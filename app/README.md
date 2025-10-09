@@ -1,15 +1,39 @@
-# React + TypeScript + Vite
+# PE Carve-Out Signals
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application for analyzing PE carve-out signals with interactive data visualization.
 
-Currently, two official plugins are available:
+## 🌐 Live Application
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**https://drdedge.github.io/carve-out-app/**
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19 + TypeScript
+- Vite 7
+- Zustand (State Management)
+- Recharts (Data Visualization)
+- Tailwind CSS
+- React Router
+
+## Development
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+```
+
+## Deployment
+
+The app is automatically deployed to GitHub Pages via GitHub Actions when changes are pushed to the `main` branch.
 
 ## Expanding the ESLint configuration
 
