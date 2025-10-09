@@ -27,6 +27,20 @@
     "newsItems": [],
     "executiveChanges": []
   },
+  "edf": {
+    "id": "edf",
+    "name": "EDF",
+    "ticker": "EDF.PA",
+    "index": "Other",
+    "industry": "Energy",
+    "description": "",
+    "productsServices": [],
+    "revenue": "",
+    "employees": null,
+    "website": "",
+    "newsItems": [],
+    "executiveChanges": []
+  },
   "adidas_group": {
     "id": "adidas_group",
     "name": "Adidas Group",

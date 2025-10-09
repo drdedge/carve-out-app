@@ -20,6 +20,7 @@
     "analyst_report",
     "earnings_call",
     "financials",
+    "investor_presentation",
     "news_article",
     "other",
     "presentation",
@@ -39,7 +40,7 @@
       "name": "Airbus",
       "ticker": "AIR",
       "index": "DAX",
-      "isDemo": true
+      "isDemo": false
     },
     {
       "id": "allianz_se",
@@ -74,7 +75,7 @@
       "name": "Beiersdorf",
       "ticker": "BEI",
       "index": "DAX",
-      "isDemo": true
+      "isDemo": false
     },
     {
       "id": "brenntag",
@@ -138,6 +139,13 @@
       "ticker": "EOAN",
       "index": "DAX",
       "isDemo": true
+    },
+    {
+      "id": "edf",
+      "name": "EDF",
+      "ticker": "EDF.PA",
+      "index": "Other",
+      "isDemo": false
     },
     {
       "id": "fresenius_medical_care",
@@ -291,7 +299,7 @@
       "name": "Siemens Healthineers",
       "ticker": "SHL",
       "index": "DAX",
-      "isDemo": true
+      "isDemo": false
     },
     {
       "id": "symrise",
@@ -564,5 +572,5 @@
       "raw": "Oct'25"
     }
   ],
-  "generatedAt": "2025-10-09T21:49:56.409774"
+  "generatedAt": "2025-10-09T22:27:06.514378"
 }

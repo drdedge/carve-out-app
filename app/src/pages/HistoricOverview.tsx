@@ -28,15 +28,24 @@ const HistoricOverview = ({ metadata, signals }: Props) => {
   const [sortDirection, setSortDirection] = useState<SortDirection>('asc');
 
   // Get all periods from Q1 2020 onwards, sorted chronologically
-  const periods = useMemo(() => {
-    const allPeriods = [...metadata.periods].sort((a, b) => a.sortKey.localeCompare(b.sortKey));
+  const allPeriods = useMemo(() => {
+    const sorted = [...metadata.periods].sort((a, b) => a.sortKey.localeCompare(b.sortKey));
 
     // Find index of Q1 2020 (sortKey would be "2020-03" based on our quarter mapping)
-    const q1_2020_index = allPeriods.findIndex(p => p.sortKey >= "2020-03");
+    const q1_2020_index = sorted.findIndex(p => p.sortKey >= "2020-03");
 
     // If Q1 2020 exists, return from that point onwards; otherwise return all periods
-    return q1_2020_index >= 0 ? allPeriods.slice(q1_2020_index) : allPeriods;
+    return q1_2020_index >= 0 ? sorted.slice(q1_2020_index) : sorted;
   }, [metadata]);
+
+  // Period range slider state
+  const [periodRangeStart, setPeriodRangeStart] = useState(0);
+  const [periodRangeEnd, setPeriodRangeEnd] = useState(allPeriods.length - 1);
+
+  // Filtered periods based on slider
+  const periods = useMemo(() => {
+    return allPeriods.slice(periodRangeStart, periodRangeEnd + 1);
+  }, [allPeriods, periodRangeStart, periodRangeEnd]);
 
   // Filter signals based on global filters
   const filteredSignals = useMemo(() => {
@@ -184,14 +193,73 @@ const HistoricOverview = ({ metadata, signals }: Props) => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between mb-6">
         <div>
           <h2 className="text-2xl font-bold text-gray-900">Historic Overview</h2>
           <p className="text-sm text-gray-600 mt-1">
             Signal trends over time - Click cells for details, click company names to dive deeper
           </p>
         </div>
-        <div className="flex gap-4">
+        <div className="flex items-center gap-6">
+          {/* Period Range Slider */}
+          <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-gray-600 font-medium whitespace-nowrap">From:</span>
+              <span className="text-xs font-bold text-accent min-w-[55px]">{allPeriods[periodRangeStart]?.display}</span>
+            </div>
+
+            <div className="relative w-64 h-6">
+              {/* Background track */}
+              <div className="absolute top-1/2 left-0 right-0 h-1 bg-gray-200 -translate-y-1/2 rounded-full"></div>
+
+              {/* Active range indicator */}
+              <div
+                className="absolute top-1/2 h-1 bg-accent -translate-y-1/2 rounded-full pointer-events-none"
+                style={{
+                  left: `${(periodRangeStart / (allPeriods.length - 1)) * 100}%`,
+                  right: `${100 - (periodRangeEnd / (allPeriods.length - 1)) * 100}%`
+                }}
+              ></div>
+
+              {/* Start slider */}
+              <input
+                type="range"
+                min={0}
+                max={allPeriods.length - 1}
+                value={periodRangeStart}
+                onChange={(e) => {
+                  const newStart = parseInt(e.target.value);
+                  if (newStart <= periodRangeEnd) {
+                    setPeriodRangeStart(newStart);
+                  }
+                }}
+                className="absolute w-full appearance-none bg-transparent cursor-pointer range-slider"
+                style={{ top: 0, height: '24px' }}
+              />
+
+              {/* End slider */}
+              <input
+                type="range"
+                min={0}
+                max={allPeriods.length - 1}
+                value={periodRangeEnd}
+                onChange={(e) => {
+                  const newEnd = parseInt(e.target.value);
+                  if (newEnd >= periodRangeStart) {
+                    setPeriodRangeEnd(newEnd);
+                  }
+                }}
+                className="absolute w-full appearance-none bg-transparent cursor-pointer range-slider"
+                style={{ top: 0, height: '24px' }}
+              />
+            </div>
+
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-gray-600 font-medium whitespace-nowrap">To:</span>
+              <span className="text-xs font-bold text-accent min-w-[55px]">{allPeriods[periodRangeEnd]?.display}</span>
+            </div>
+          </div>
+
           <select
             value={metric}
             onChange={(e) => setMetric(e.target.value as MetricType)}
@@ -206,17 +274,6 @@ const HistoricOverview = ({ metadata, signals }: Props) => {
 
       {/* Heatmap Table */}
       <div className="bg-white rounded-lg shadow-md overflow-hidden border-2 border-gray-300">
-        {/* Scroll hint */}
-        {periods.length > 12 && (
-          <div className="bg-blue-50 border-b border-blue-200 px-4 py-2 text-sm text-blue-700 flex items-center justify-between">
-            <span>
-              📊 Showing {periods.length} periods from {periods[0]?.display || 'Q1 2020'} to {periods[periods.length - 1]?.display || 'present'}
-            </span>
-            <span className="text-xs text-blue-600">
-              ← Scroll horizontally to view all periods →
-            </span>
-          </div>
-        )}
         <div className="overflow-x-auto overflow-y-auto max-h-[600px]">
           <table className="min-w-full divide-y divide-gray-200">
             <thead className="bg-gradient-to-r from-gray-50 to-gray-100 sticky top-0 z-20">

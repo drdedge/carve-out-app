@@ -203,14 +203,40 @@
       "name": "DTR0CK",
       "ticker": "DTR0CK",
       "byPeriod": {
-        "Q3-2025": {
-          "periodDisplay": "Q3 2025",
-          "sortKey": "2025-09",
-          "signalCount": 1,
-          "totalConfidence": 0.78,
-          "avgConfidence": 0.78,
+        "Q2-2025": {
+          "periodDisplay": "Q2 2025",
+          "sortKey": "2025-06",
+          "signalCount": 7,
+          "totalConfidence": 5.199999999999999,
+          "avgConfidence": 0.74,
           "signalTypes": {
-            "STRATEGIC_REVIEW_SIGNAL": 1
+            "STRATEGIC_REVIEW_SIGNAL": 2,
+            "CAPEX_SIGNAL": 2,
+            "MANAGEMENT_LANGUAGE_SIGNAL": 2,
+            "SEGMENT_REPORTING_SIGNAL": 1
+          }
+        },
+        "Q1-2025": {
+          "periodDisplay": "Q1 2025",
+          "sortKey": "2025-03",
+          "signalCount": 5,
+          "totalConfidence": 3.8499999999999996,
+          "avgConfidence": 0.77,
+          "signalTypes": {
+            "SEGMENT_REPORTING_SIGNAL": 1,
+            "STRATEGIC_REVIEW_SIGNAL": 2,
+            "MANAGEMENT_LANGUAGE_SIGNAL": 1,
+            "EXTERNAL_PRESSURE_SIGNAL": 1
+          }
+        },
+        "Q2-2024": {
+          "periodDisplay": "Q2 2024",
+          "sortKey": "2024-06",
+          "signalCount": 1,
+          "totalConfidence": 0.5,
+          "avgConfidence": 0.5,
+          "signalTypes": {
+            "LEADERSHIP_SIGNAL": 1
           }
         }
       }
@@ -591,6 +617,48 @@
         }
       }
     },
+    "daimler_truck": {
+      "name": "Daimler Truck",
+      "ticker": "DTG",
+      "byPeriod": {
+        "Q2-2025": {
+          "periodDisplay": "Q2 2025",
+          "sortKey": "2025-06",
+          "signalCount": 7,
+          "totalConfidence": 5.199999999999999,
+          "avgConfidence": 0.74,
+          "signalTypes": {
+            "STRATEGIC_REVIEW_SIGNAL": 2,
+            "CAPEX_SIGNAL": 2,
+            "MANAGEMENT_LANGUAGE_SIGNAL": 2,
+            "SEGMENT_REPORTING_SIGNAL": 1
+          }
+        },
+        "Q1-2025": {
+          "periodDisplay": "Q1 2025",
+          "sortKey": "2025-03",
+          "signalCount": 5,
+          "totalConfidence": 3.8499999999999996,
+          "avgConfidence": 0.77,
+          "signalTypes": {
+            "SEGMENT_REPORTING_SIGNAL": 1,
+            "STRATEGIC_REVIEW_SIGNAL": 2,
+            "MANAGEMENT_LANGUAGE_SIGNAL": 1,
+            "EXTERNAL_PRESSURE_SIGNAL": 1
+          }
+        },
+        "Q2-2024": {
+          "periodDisplay": "Q2 2024",
+          "sortKey": "2024-06",
+          "signalCount": 1,
+          "totalConfidence": 0.5,
+          "avgConfidence": 0.5,
+          "signalTypes": {
+            "LEADERSHIP_SIGNAL": 1
+          }
+        }
+      }
+    },
     "deutsche_bank": {
       "name": "Deutsche Bank",
       "ticker": "DBK",
@@ -914,6 +982,56 @@
     }
   },
   "Other": {
+    "edf": {
+      "name": "EDF",
+      "ticker": "EDF.PA",
+      "byPeriod": {
+        "Q4-2022": {
+          "periodDisplay": "Q4 2022",
+          "sortKey": "2022-12",
+          "signalCount": 3,
+          "totalConfidence": 2.3499999999999996,
+          "avgConfidence": 0.78,
+          "signalTypes": {
+            "LEADERSHIP_SIGNAL": 1,
+            "STRATEGIC_REVIEW_SIGNAL": 1,
+            "EXTERNAL_PRESSURE_SIGNAL": 1
+          }
+        },
+        "Q4-2023": {
+          "periodDisplay": "Q4 2023",
+          "sortKey": "2023-12",
+          "signalCount": 3,
+          "totalConfidence": 2.0300000000000002,
+          "avgConfidence": 0.68,
+          "signalTypes": {
+            "STRATEGIC_REVIEW_SIGNAL": 2,
+            "SEGMENT_REPORTING_SIGNAL": 1
+          }
+        },
+        "Q1-2023": {
+          "periodDisplay": "Q1 2023",
+          "sortKey": "2023-03",
+          "signalCount": 2,
+          "totalConfidence": 1.5699999999999998,
+          "avgConfidence": 0.78,
+          "signalTypes": {
+            "STRATEGIC_REVIEW_SIGNAL": 1,
+            "MANAGEMENT_LANGUAGE_SIGNAL": 1
+          }
+        },
+        "Q1-2024": {
+          "periodDisplay": "Q1 2024",
+          "sortKey": "2024-03",
+          "signalCount": 1,
+          "totalConfidence": 0.65,
+          "avgConfidence": 0.65,
+          "signalTypes": {
+            "CAPEX_SIGNAL": 1
+          }
+        }
+      }
+    },
     "kingenta": {
       "name": "Kingenta",
       "ticker": "002470.SZ",
