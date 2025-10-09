@@ -26,13 +26,34 @@ export const useData = () => {
     const loadData = async () => {
       try {
         const baseUrl = import.meta.env.BASE_URL;
+        console.log('[useData] BASE_URL:', baseUrl);
+        console.log('[useData] import.meta.env:', import.meta.env);
+
+        const dataUrls = [
+          `${baseUrl}data/metadata.json`,
+          `${baseUrl}data/signals_normalized.json`,
+          `${baseUrl}data/index_summaries.json`,
+          `${baseUrl}data/company_profiles.json`,
+          `${baseUrl}data/company_financials.json`,
+        ];
+
+        console.log('[useData] Fetching data from URLs:', dataUrls);
+
         const [metadataRes, signalsRes, summariesRes, profilesRes, financialsRes] = await Promise.all([
-          fetch(`${baseUrl}data/metadata.json`),
-          fetch(`${baseUrl}data/signals_normalized.json`),
-          fetch(`${baseUrl}data/index_summaries.json`),
-          fetch(`${baseUrl}data/company_profiles.json`),
-          fetch(`${baseUrl}data/company_financials.json`),
+          fetch(dataUrls[0]),
+          fetch(dataUrls[1]),
+          fetch(dataUrls[2]),
+          fetch(dataUrls[3]),
+          fetch(dataUrls[4]),
         ]);
+
+        console.log('[useData] Response statuses:', {
+          metadata: metadataRes.status,
+          signals: signalsRes.status,
+          summaries: summariesRes.status,
+          profiles: profilesRes.status,
+          financials: financialsRes.status,
+        });
 
         if (!metadataRes.ok || !signalsRes.ok || !summariesRes.ok || !profilesRes.ok || !financialsRes.ok) {
           throw new Error('Failed to load data files');
@@ -44,6 +65,8 @@ export const useData = () => {
         const profiles: AllCompanyProfiles = await profilesRes.json();
         const financials: AllCompanyFinancials = await financialsRes.json();
 
+        console.log('[useData] Successfully loaded all data');
+
         setState({
           metadata,
           signals,
@@ -54,6 +77,7 @@ export const useData = () => {
           error: null,
         });
       } catch (error) {
+        console.error('[useData] Error loading data:', error);
         setState({
           metadata: null,
           signals: [],
