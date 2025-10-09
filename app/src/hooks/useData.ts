@@ -25,12 +25,13 @@ export const useData = () => {
   useEffect(() => {
     const loadData = async () => {
       try {
+        const baseUrl = import.meta.env.BASE_URL;
         const [metadataRes, signalsRes, summariesRes, profilesRes, financialsRes] = await Promise.all([
-          fetch('/data/metadata.json'),
-          fetch('/data/signals_normalized.json'),
-          fetch('/data/index_summaries.json'),
-          fetch('/data/company_profiles.json'),
-          fetch('/data/company_financials.json'),
+          fetch(`${baseUrl}data/metadata.json`),
+          fetch(`${baseUrl}data/signals_normalized.json`),
+          fetch(`${baseUrl}data/index_summaries.json`),
+          fetch(`${baseUrl}data/company_profiles.json`),
+          fetch(`${baseUrl}data/company_financials.json`),
         ]);
 
         if (!metadataRes.ok || !signalsRes.ok || !summariesRes.ok || !profilesRes.ok || !financialsRes.ok) {
