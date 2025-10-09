@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+!carveout.db
+.venv/
+venv/
+.env
+carveout.db
+
+# Node / Frontend
+node_modules/
+.npm
+.next/
+dist/
+dist-ssr/
+build/
+*.local
+yarn-error.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Logs
+*.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Docker artifacts
+pgdata/
+nul
+
+# Web scraping data
+scripts/webscrapping/data/html_pages/
+scripts/webscrapping/data/cf_clearance.json
+data/DAX/financials/*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/

@@ -1,0 +1,3217 @@
+{
+  "kingenta": {
+    "id": "kingenta",
+    "name": "Kingenta",
+    "ticker": "002470.SZ",
+    "index": "Other",
+    "industry": "Chemicals",
+    "description": "",
+    "productsServices": [],
+    "revenue": "",
+    "employees": null,
+    "website": "",
+    "newsItems": [],
+    "executiveChanges": []
+  },
+  "philips": {
+    "id": "philips",
+    "name": "Philips",
+    "ticker": "PHIA",
+    "index": "Other",
+    "industry": "Healthcare",
+    "description": "",
+    "productsServices": [],
+    "revenue": "",
+    "employees": null,
+    "website": "",
+    "newsItems": [],
+    "executiveChanges": []
+  },
+  "adidas_group": {
+    "id": "adidas_group",
+    "name": "Adidas Group",
+    "ticker": "ADS",
+    "index": "DAX",
+    "industry": "Sporting Goods",
+    "description": "Adidas Group is a global leader in the sporting goods industry, offering a wide range of athletic and lifestyle footwear, apparel, and accessories. The company targets athletes, sports enthusiasts, and fashion-conscious consumers seeking performance and style.",
+    "productsServices": [
+      "Footwear",
+      "Apparel",
+      "Accessories",
+      "Sporting equipment"
+    ],
+    "revenue": "Estimated over $25 billion",
+    "employees": 62000,
+    "website": "http://www.adidas-group.com",
+    "newsItems": [
+      {
+        "title": "adidas - adidas reports revenue increase in the third quarter, underlying business developing better than expected",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/adidas-reports-revenue-increase-in-the-third-quarter-underlying-b/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "adidas - adidas announces preliminary third quarter results and increases full year guidance",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/adidas-announces-preliminary-third-quarter-results-and-increases/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "adidas - adidas reports second quarter revenues flat versus the prior year; gross margin and operating profit better than expected",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/adidas-reports-second-quarter-revenues-flat-versus-the-prior-yea/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "adidas - adidas announces preliminary second quarter results and updates full year guidance",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/adidas-announces-preliminary-second-quarter-results-and-updates/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "adidas - Amanda Rajkumar, Executive Board Member Global Human Resources, People and Culture to step down from adidas Executive Board",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/amanda-rajkumar-executive-board-member-global-human-resources-pe/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "adidas - adidas to release existing YEEZY product in May 2023",
+        "link": "https://www.adidas-group.com/en/media/news-archive/press-releases/2023/adidas-to-release-existing-yeezy-product-in-may-2023/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Andreas Hubert",
+        "title": "Chief Information Officer",
+        "action": "changed",
+        "date": "August 1 2025",
+        "summary": ""
+      },
+      {
+        "name": "Markus Morent",
+        "title": "Managing Director, Adidas Korea",
+        "action": "changed",
+        "date": "June 20 2025",
+        "summary": ""
+      },
+      {
+        "name": "Carla Murphy",
+        "title": "Senior Vice President, Global General Manager, Adidas Outdoor, Adidas Terrex and Five Ten",
+        "action": "changed",
+        "date": "May 30 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "airbus_2": {
+    "id": "airbus_2",
+    "name": "Airbus",
+    "ticker": "AIR",
+    "index": "DAX",
+    "industry": "Aerospace",
+    "description": "Airbus is a global leader in the aerospace industry, providing a diverse range of products including commercial aircraft, helicopters, military vehicles, and space rocket launchers. The company targets commercial airlines, defense sectors, and governmental organizations worldwide with their state-of-the-art, sustainable aerospace solutions.",
+    "productsServices": [
+      "Commercial Aircraft",
+      "Helicopters",
+      "Defense and Space",
+      "Unmanned Aerial Systems",
+      "Cybersecurity Solutions"
+    ],
+    "revenue": "Estimated $70 billion",
+    "employees": 134000,
+    "website": "http://www.airbus.com",
+    "newsItems": [
+      {
+        "title": "Five-bladed Airbus H145 touches down in West Africa",
+        "link": "https://www.airbus.com/en/newsroom/stories/2025-10-five-bladed-airbus-h145-touches-down-in-west-africa",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Airbus reports share buyback transactions 22-26 September 2025",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-airbus-reports-share-buyback-transactions-22-26-september-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "StarFlight orders three Airbus H145s to strengthen Tasmania’s emergency air services",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-starflight-orders-three-airbus-h145s-to-strengthen-tasmanias",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Royal Thai Air Force orders next generation Airbus A330 MRTT+",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-royal-thai-air-force-orders-next-generation-airbus-a330-mrtt",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Royal Thai Air Force adds two Airbus H225 helicopters",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-royal-thai-air-force-adds-two-airbus-h225-helicopters",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "What is a Full Flight Simulator?",
+        "link": "https://www.airbus.com/en/newsroom/stories/2025-09-what-is-a-full-flight-simulator",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Airbus Flexrotor: Unmatched maritime capabilities",
+        "link": "https://www.airbus.com/en/newsroom/stories/2025-09-airbus-flexrotor-unmatched-maritime-capabilities",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Airbus reports share buyback transactions 15-19 September 2025",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-airbus-reports-share-buyback-transactions-15-19-september-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Air Niugini signs Flight Hour Services contract for A220 fleet",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-air-niugini-signs-flight-hour-services-contract-for-a220-fleet",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Airbus reports share buyback transactions 8-12 September 2025",
+        "link": "https://www.airbus.com/en/newsroom/press-releases/2025-09-airbus-reports-share-buyback-transactions-8-12-september-2025",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "allianz_se": {
+    "id": "allianz_se",
+    "name": "Allianz SE",
+    "ticker": "ALV",
+    "index": "DAX",
+    "industry": "Insurance",
+    "description": "Allianz SE is a global leader in insurance and financial services, providing a range of products including life and health insurance, property-casualty insurance, and asset management services to both private and corporate clients.",
+    "productsServices": [
+      "Life and Health Insurance",
+      "Property-Casualty Insurance",
+      "Asset Management",
+      "Travel Insurance"
+    ],
+    "revenue": "",
+    "employees": 150269,
+    "website": "http://www.allianz.com",
+    "newsItems": [
+      {
+        "title": "Decarbonizing Real Estate: Raphael Mertens on PIMCO Prime's Path to Net Zero",
+        "link": "https://www.allianz.com/en/mediacenter/news/interviews/250210-raphael-mertens-on-pimco-primes-path-to-net-zero.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Allianz Risk Barometer 2025 | Allianz Commercial",
+        "link": "https://commercial.allianz.com/news-and-insights/news/allianz-risk-barometer-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Together, we go further",
+        "link": "https://www.allianz.com/en/mediacenter/news/articles/250203-together-we-go-further.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Allianz | Allianz Global Pension Report 2025: Time to walk the talk",
+        "link": "https://www.allianz.com/en/mediacenter/news/reports/250130-allianz-global-pension-report-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Smarter claims management, smoother settlements",
+        "link": "https://www.allianz.com/en/mediacenter/news/articles/250205-smarter-claims-management-smoother-settlements.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Allianz | Insuring the future: The virtuous cycle of insurance and sustainability",
+        "link": "https://www.allianz.com/en/mediacenter/news/reports/250121-sustainable-development-goals.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Power of Unity: A Cause Close to My Heart",
+        "link": "https://www.allianz.com/en/mediacenter/news/articles/250110-power-of-unity-a-cause-close-to-my-heart.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Allianz receives high recognition from the Dow Jones Sustainability Index",
+        "link": "https://www.allianz.com/en/mediacenter/news/articles/250107-allianz-receives-high-recognition-from-the-dow-jones-sustainability-index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Allianz and BSD launch partnership to improve safety in bobsleighing",
+        "link": "https://www.allianz.com/en/mediacenter/news/media-releases/241223-new-partnership-to-improve-safety-in-bobsleighing.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "History of Allianz – Moments of decision, Moments that matter",
+        "link": "https://www.allianz.com/en/mediacenter/news/articles/241218-history-of-allianz-moments-of-decision-moments-that-matter.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Claus Stickler",
+        "title": "Managing Director, Allianz Investment Management",
+        "action": "changed",
+        "date": "February 17 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "basf": {
+    "id": "basf",
+    "name": "BASF",
+    "ticker": "BAS",
+    "index": "DAX",
+    "industry": "Chemicals",
+    "description": "BASF is a global chemical company supplying a wide range of products across diverse industries including agriculture, automotive, construction, and pharmaceuticals, among others. It caters to customers around the world, providing innovative solutions to meet complex challenges.",
+    "productsServices": [
+      "Performance Materials",
+      "Chemicals",
+      "Functional Materials & Solutions",
+      "Agricultural Solutions",
+      "Oil & Gas"
+    ],
+    "revenue": "Estimated €80 billion",
+    "employees": 117000,
+    "website": "http://www.basf.com",
+    "newsItems": [
+      {
+        "title": "Personnel changes at BASF Corporate Communications & Government Relations",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-193",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BASF’s SYNSPIRE® G1-110 catalyst enhances steam efficiency at Nan Ya Plastics Corp’ 2-Ethylhexanol Plant, accelerating sustainable operations",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-197",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BASF evaluates strategic options for feed enzyme business",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/10/p-25-189",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Joint News Release - BASF and Louis Dreyfus Company Complete Sale and Purchase Transaction for BASF’s Food and Health Performance Ingredients Business",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-188",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BASF completes the sale of its Brazilian decorative paints business to Sherwin-Williams",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/10/p-25-195",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BASF launches podcast SUBSTANCE",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-186",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BASF to exit hydrosulfites business and close production facility in Ludwigshafen",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-181",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Cutting CO2e emissions by 30 percent without compromising yield: BASF shares new findings on rice from Global Carbon Field Trials",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-162",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Chemetall receives the Airbus SQIP 2025 award for its 2024 performance",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-187",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Groundbreaking ceremony at BASF’s Ludwigshafen site: next project phase for one of the most powerful heat pumps for CO2-free steam generation",
+        "link": "https://www.basf.com/global/en/media/news-releases/2025/09/p-25-192",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Silke Wischeropp",
+        "title": "General Counsel, Chief Compliance and Human Rights Officer and President, Legal, Compliance and Insurance",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      },
+      {
+        "name": "Dschun Song",
+        "title": "Vice President of Global Strategic Marketing, Isocyanates",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      },
+      {
+        "name": "Tobias Schlichtmann",
+        "title": "Senior Vice President of Strategic Projects, Technical Services",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "bayer": {
+    "id": "bayer",
+    "name": "Bayer",
+    "ticker": "BAYN",
+    "index": "DAX",
+    "industry": "Pharmaceuticals",
+    "description": "Bayer is a global enterprise with core competencies in the life science fields of health care and agriculture. It offers a range of products that target various therapeutic areas in human and veterinary medicine, as well as crop protection chemicals and biotechnology products.",
+    "productsServices": [
+      "Pharmaceuticals",
+      "Consumer Health",
+      "Crop Science",
+      "Animal Health"
+    ],
+    "revenue": "Approximately €50 billion",
+    "employees": 100000,
+    "website": "http://www.bayer.de",
+    "newsItems": [
+      {
+        "title": "Annual Stockholders' Meeting 2025",
+        "link": "https://www.bayer.com/media/en-us/2025-presskit-annual-stockholders-meeting/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Articles tagged with 'fachpresse' | Bayer",
+        "link": "https://www.bayer.com/media/en-us/?h=1&t=fachpresse",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Financial News Conference on the Full Year 2024 Results",
+        "link": "https://www.bayer.com/media/en-us/financial-news-conference-on-the-full-year-2024-results/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Articles tagged with 'Investor News' | BayerBack ButtonSearch IconFilter Icon",
+        "link": "https://www.bayer.com/media/en-us/?h=1&t=Investor%20News",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Annual Stockholders' Meeting 2024",
+        "link": "https://www.bayer.com/media/en-us/2024-presskit-annual-stockholders-meeting/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Pressemappe Nubeqa® - News von Bayer",
+        "link": "https://media.bayer.de/baynews/baynews.nsf/id/Pressemappe-Nubeqa?Open&parent=news-overview-category-search-de&ccm=020",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fit in den Frühling mit Megaflex und Murnil - News von Bayer",
+        "link": "http://presse.bayer.de/baynews/baynews.nsf/id/Fit-in-den-Fruehling-mit-Megaflex-und-Murnil?Open&parent=news-overview-category-search-de&ccm=020",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Nachhaltigere Agrarlösungen aus neuen und innovativen Gewächshäusern in der Wüste Arizonas - News von Bayer",
+        "link": "http://presse.bayer.de/baynews/baynews.nsf/id/Nachhaltigere-Agrarloesungen-aus-neuen-und-innovativen-Gewaechshaeusern-in-der-Wueste-Arizonas?Open&parent=news-overview-category-search-de&ccm=020",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "9 von 10 Hundehaltern bevorzugen abwehrenden Zeckenschutz - News von Bayer",
+        "link": "http://presse.bayer.de/baynews/baynews.nsf/id/9-von-10-Hundehaltern-bevorzugen-abwehrenden-Zeckenschutz?Open&parent=news-overview-category-search-de&ccm=020",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "So schützen Hundehalter ihre Tiere vor Zecken - News von Bayer",
+        "link": "http://presse.bayer.de/baynews/baynews.nsf/id/So-schuetzen-Hundehalter-ihre-Tiere-vor-Zecken?Open&parent=news-overview-category-search-de&ccm=020",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "beiersdorf": {
+    "id": "beiersdorf",
+    "name": "Beiersdorf",
+    "ticker": "BEI",
+    "index": "DAX",
+    "industry": "Household Products",
+    "description": "Beiersdorf AG is a leading provider of personal-care products and adhesive tapes, targeting consumers worldwide. Known for its skincare products including top brands such as NIVEA, Eucerin, and La Prairie, the company offers a range of items from moisturizers and cleansers to repair creams and anti-aging products.",
+    "productsServices": [
+      "Skincare",
+      "Personal Care",
+      "Adhesive Tapes"
+    ],
+    "revenue": "Estimated over $8 billion",
+    "employees": 20000,
+    "website": "http://www.beiersdorf.com",
+    "newsItems": [
+      {
+        "title": "A Winning Team Continues: NIVEA MEN and Real Madrid Extend Global Partnership Through 2030",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/10/02-a-winning-team-continues-nivea-men-and-real-madrid-extend-global-partnership-through-2030",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New leadership for Eucerin & Hansaplast: Burcu Andreae-Nehlsen joins Executive Committee at Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/10/01-new-leadership-for-eucerin-and-hansaplast-burcu-andreae-nehlsen-joins-executive-committee",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf brings epigenetic innovation to the mass market: NIVEA serum featuring skin rejuvenation ingredient EPICELLINE® | Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/08/13-beiersdorf-brings-epigenetic-innovation-to-the-mass-market",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf delivers solid H1 2025",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/08/06-beiersdorf-delivers-solid-h1-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf adjusts forecast for the full year 2025",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/08/05-beiersdorf-adjusts-forecast-for-the-full-year-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf adjusts forecast for the full year 2025",
+        "link": "https://www.beiersdorf.com/newsroom/press-news/all-news/2025/08/05-beiersdorf-adjusts-forecast-for-the-full-year-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf implements EcoBeautyScore | Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/07/17-beiersdorf-implements-ecobeautyscore-for-nivea-and-eucerin",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "NIVEA gives loneliness a face in new global campaign ’We are not alone in feeling alone.’ | Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/07/14-nivea-global-campaign-we-are-not-alone-in-feeling-alone",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New NIVEA study: Young people rank as the loneliest age group | Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/06/24-new-nivea-study-young-people-rank-as-the-loneliest-age-group",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Beiersdorf strengthens its global production network and invests €300 million in plant expansion in Poznań | Beiersdorf",
+        "link": "https://www.beiersdorf.com/newsroom/press-information/all-press-releases/2025/06/05-beiersdorf-invests-300-million-euro-in-plant-expansion-in-poznan",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Burcu Andreae-Nehlsen",
+        "title": "President of Derma and Health Care",
+        "action": "changed",
+        "date": "October 3 2025",
+        "summary": ""
+      },
+      {
+        "name": "Anke Schmidt",
+        "title": "Vice President, Corporate Communications and Government Relations",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "bmw": {
+    "id": "bmw",
+    "name": "BMW",
+    "ticker": "BMW",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "BMW, known officially as Bayerische Motoren Werke AG, specializes in the production of luxury vehicles and motorcycles aimed at affluent individuals seeking premium automotive experiences. They focus on innovation in mobility, including electric and hybrid vehicles.",
+    "productsServices": [
+      "Luxury cars",
+      "Sports cars",
+      "Electric vehicles",
+      "Motorcycles"
+    ],
+    "revenue": "",
+    "employees": 133778,
+    "website": "http://www.bmwgroup.com",
+    "newsItems": [
+      {
+        "title": "BMW Group maintains BEV growth path in challenging market situation in 2024",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0447427EN/bmw-group-maintains-bev-growth-path-in-challenging-market-situation-in-2024",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Setting the course for continuity: BMW AG lines up successor to head the Supervisory Board",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0446847EN/setting-the-course-for-continuity:-bmw-ag-lines-up-successor-to-head-the-supervisory-board",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BMW Group confirms adjusted full year guidance",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0446175EN/bmw-group-confirms-adjusted-full-year-guidance",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BMW Group posts significant BEV growth in challenging market conditions",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0445536EN/bmw-group-posts-significant-bev-growth-in-challenging-market-conditions",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BMW Group adjusts guidance for 2024 financial year",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0444971EN/bmw-group-adjusts-guidance-for-2024-financial-year",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BMW Group continues profitability course in a volatile environment",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0444160EN/bmw-group-continues-profitability-course-in-a-volatile-environment",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Statement on European Commission’s ongoing antitrust proceedings",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0294208EN/statement-on-european-commission's-ongoing-antitrust-proceedings",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "BMW Group posts strong growth in fully-electric vehicles and upper premium segment in first half of 2024",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0443729EN/bmw-group-posts-strong-growth-in-fully-electric-vehicles-and-upper-premium-segment-in-first-half-of-2024",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Statement Oliver Zipse, Chairman of the Board of Management of BMW AG,104th Annual General Meeting of BMW AG on 15th May 2024, Livestream from BMW Welt in Munich",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0442059EN/statement-oliver-zipse-chairman-of-the-board-of-management-of-bmw-ag-104th-annual-general-meeting-of-bmw-ag-on-15th-may-2024-livestream-from-bmw-welt-in-munich",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Robust results within full-year guidance: BMW Group has a successful start to 2024",
+        "link": "https://www.press.bmwgroup.com/global/article/detail/T0441795EN/robust-results-within-full-year-guidance:-bmw-group-has-a-successful-start-to-2024",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "brenntag": {
+    "id": "brenntag",
+    "name": "Brenntag",
+    "ticker": "BNTGF",
+    "index": "DAX",
+    "industry": "Wholesale",
+    "description": "Brenntag is a global market leader in chemical and ingredients distribution, offering a diverse range of products primarily to the food, pharmaceutical, and manufacturing industries.",
+    "productsServices": [
+      "Acids & Bases",
+      "Solvents",
+      "Specialty Chemicals",
+      "Food Ingredients",
+      "Personal Care Ingredients",
+      "Pharmaceutical Ingredients"
+    ],
+    "revenue": "Approximately $15 billion",
+    "employees": 17000,
+    "website": "http://www.brenntag.com",
+    "newsItems": [
+      {
+        "title": "Brenntag Annual General Meeting: All motions proposed by company have been approved with high rates | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-annual-general-meeting-all-motions-proposed-by-company-have-been-approved-with-high-rates.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag Specialties announces an agreement with SE Tylose to distribute their range HEC and MC Cellulose Ethers in Canada | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-specialties-announces-an-agreement-with-se-tylose-to-distribute-their-range-hec-and-mc-cellulose-ethers-in-canada.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag broadens its portfolio for building protection products with exclusive distribution agreement with Evonik | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-broadens-its-portfolio-for-building-protection-products-with-exclusive-distribution-agreement-with-evonik.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag Specialties significantly expands Life Science presence in China with acquisition of Shanghai Saifu Chemical | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-specialties-significantly-expands-life-science-presence-in-china-with-acquisition-of-shanghai-saifu-chemical.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag: Shareholder Registration for the AGM and Voting Procedures | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-shareholder-registration-for-the-agm-and-voting-procedures.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag SE’s statement on Glass Lewis’ voting recommendation dated 31 May 2023 | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-ses-statement-on-glass-lewis-voting-recommendation-dated-31-may-2023.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag Nutrition appointed as distribution partner for Oterra in Australia | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-nutrition-appointed-as-distribution-partner-for-oterra-in-australia.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag and ML Polyolefins sign cooperation agreement focusing on stable, high quality recyclates for demanding applications | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-and-ml-polyolefins-sign-cooperation-agreement-focusing-on-stable-high-quality-recyclates-for-demanding-applications.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag SE’s statement on ISS’ voting recommendation dated 26 May 2023 | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-ses-statement-on-iss-voting-recommendation-dated-26-may-2023.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Brenntag Specialties Pharma provides new tailor-made service that creates sustainable enzyme stability for bio-catalysis | BrenntagBack ButtonSearch IconFilter Icon",
+        "link": "https://corporate.brenntag.com/en/media/news/brenntag-specialties-pharma-provides-new-tailormade-service-that-creates-sustainable-enzyme-stability-for-biocatalysis.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Jens Birgersson",
+        "title": "Chief Executive Officer and Director",
+        "action": "changed",
+        "date": "October 1 2025",
+        "summary": ""
+      },
+      {
+        "name": "Daan Thomassen",
+        "title": "Senior Manager of Projects and Project Management",
+        "action": "changed",
+        "date": "June 23 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "commerzbank": {
+    "id": "commerzbank",
+    "name": "Commerzbank",
+    "ticker": "CBK",
+    "index": "DAX",
+    "industry": "Banking",
+    "description": "Commerzbank is a leading German bank offering a wide range of financial services including personal banking, loans, business banking, and investment services, catering to both individual customers and corporate clients.",
+    "productsServices": [
+      "Personal Banking",
+      "Business Banking",
+      "Corporate Banking",
+      "Investment Services",
+      "Asset Management"
+    ],
+    "revenue": "",
+    "employees": 47000,
+    "website": "http://www.commerzbank.com",
+    "newsItems": [
+      {
+        "title": "Commerzbank starts share buyback of €1bn - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/fifth-share-buyback.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Max Hohenberg appointed new Head of Communications at Commerzbank AG - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/max-hohenberg.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Commerzbank’s 10th “Unternehmerperspektiven” Switzerland Study, Reveals Optimistic Sentiment Among Companies - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/unternehmerperspektiven-switzerland-study.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Record figures first half of the year - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/quarterly-figures-q2-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Commerzbank to invest in tomorrow’s specialists and managers - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/young-talents-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Commerzbank proves high resilience in EBA stress test - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/stress-test-result-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Commerzbank Mourns the Loss of Head of Communications Philipp Encz - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/loss-of-philipp-encz.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Impressum Commerzbank AG - Commerzbank",
+        "link": "https://www.commerzbank.de/hinweise/impressum/?hidecmp=true",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Annual General Meeting 2025 - voting results - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/voting-results-agm-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Agreement on framework social plan and settlement of interests - Group Website",
+        "link": "https://www.commerzbank.de/group/newsroom/press-releases/agreement-framework-regulations.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "continental": {
+    "id": "continental",
+    "name": "Continental",
+    "ticker": "CON",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Continental is a leading global automotive manufacturing company, providing a myriad of products including automotive safety, powertrain solutions, chassis components, and intelligent mobility solutions. It serves automotive manufacturers and a variety of other industries with advanced technologies and materials.",
+    "productsServices": [
+      "Tires",
+      "Brake Systems",
+      "Powertrain Components",
+      "Automotive Safety",
+      "Chassis and Body",
+      "Infotainment Solutions"
+    ],
+    "revenue": "Approximately $50 billion",
+    "employees": 233000,
+    "website": "http://www.continental.com",
+    "newsItems": [
+      {
+        "title": "Mercedes-Benz GLE and GLS Factory-fitted with Continental Tires",
+        "link": "https://www.continental.com/en/press/press-releases/20251002-mercedes-gle/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Agritechnica 2025: ContiTech Now Offers Round Baler Belts in Original Equipment Quality for the Aftermarket",
+        "link": "https://www.continental.com/en/press/press-releases/250923-baler-belts/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Continental Brings Materials and Technology Expertise from the Car to the Kitchen",
+        "link": "https://www.continental.com/en/press/press-releases/250929-nobilia/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New city bus tire launched with high share of renewable and recycled materials",
+        "link": "https://www.continental.com/en/press/press-releases/20250917-conti-urban-ha-5-nxt/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Continental CrossContact RX Tires Feature on Cadillac OPTIQ and Chevrolet Equinox EV Electric SUVs",
+        "link": "https://www.continental.com/en/press/press-releases/20250915-cadillac-optiq/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "More Sustainable Tires: Continental Uses Synthetic Rubber Made From Used Cooking Oil",
+        "link": "https://www.continental.com/en/press/press-releases/20250909-rubber-resins-additives/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "ContiTech Launches Thunderbolt SilentSync® Composite Sprockets to Help Customers Optimize Drive Performance and Reduce System Costs",
+        "link": "https://www.continental.com/en/press/press-releases/250910-thunderbolt/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "ContiTech Launches Production at New Hydraulic Plant in Aguascalientes",
+        "link": "https://www.continental.com/en/press/press-releases/250910-aguascalientes/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Continental Invests in New Recycling Technology to Recover Raw Materials from Waste Rubber",
+        "link": "https://www.continental.com/en/press/press-releases/250903-recycling-technology/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Focus on Long-term Business Development: Regent Acquires Original Equipment Solutions from ContiTech",
+        "link": "https://www.continental.com/en/press/press-releases/202508-continental-ct/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Gunter Dunkel",
+        "title": "Member of the Supervisory Board",
+        "action": "changed",
+        "date": "September 23 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "daimler_truck": {
+    "id": "daimler_truck",
+    "name": "Daimler Truck",
+    "ticker": "DTG",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Daimler Trucks manufactures a wide range of commercial vehicles, targeting various sectors including long-haul, distribution, construction, and municipal services. The company focuses on innovation in areas such as autonomous driving, connectivity, and environmentally friendly technologies.",
+    "productsServices": [
+      "Long-haul trucks",
+      "Distribution trucks",
+      "Construction trucks",
+      "Municipal vehicles",
+      "Electric trucks",
+      "Autonomous trucks"
+    ],
+    "revenue": "",
+    "employees": 100000,
+    "website": "http://www.daimlertruck.com",
+    "newsItems": [
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53100287&tx_solr[q]=53100287",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53131089&tx_solr[q]=53131089",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53126298&tx_solr[q]=53126298",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New UNI-TOUCH operating system in daily use: Another Unimog implement carrier joins the Wertheim vehicle fleet",
+        "link": "https://www.daimlertruck.com/en/newsroom/pressrelease/53161685",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New UNI-TOUCH operating system in daily use: Another Unimog implement carrier joins the Wertheim vehicle fleet",
+        "link": "https://www.daimlertruck.com/en/newsroom/pressrelease/new-uni-touch-operating-system-in-daily-use-another-unimog-implement-carrier-joins-the-wertheim-vehicle-fleet-53161685",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "37 eCitaro buses for local public transport: Stadtwerke Ulm / Neu-Ulm continues to rapidly expand electromobility",
+        "link": "https://www.daimlertruck.com/en/newsroom/pressrelease/37-ecitaro-buses-for-local-public-transport-stadtwerke-ulm-neu-ulm-continues-to-rapidly-expand-electromobility-53138904",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53091889&tx_solr[q]=53091889",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53086562&tx_solr[q]=53086562",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Media Center",
+        "link": "https://www.daimlertruck.com/en/newsroom/media-center?modal=53089862&tx_solr[q]=53089862",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fully electric for the dairy: first Belgian customer takes over the eActros 600",
+        "link": "https://www.daimlertruck.com/en/newsroom/pressrelease/fully-electric-for-the-dairy-first-belgian-customer-takes-over-the-eactros-600-53119769",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "deutsche_bank": {
+    "id": "deutsche_bank",
+    "name": "Deutsche Bank",
+    "ticker": "DBK",
+    "index": "DAX",
+    "industry": "Banking",
+    "description": "Deutsche Bank is a leading global banking and financial services company, providing a wide array of services including investment banking, asset and wealth management, retail banking, and transaction banking to individuals, corporations, and governments worldwide.",
+    "productsServices": [
+      "Investment Banking",
+      "Asset Management",
+      "Wealth Management",
+      "Retail Banking",
+      "Corporate Banking"
+    ],
+    "revenue": "Approximately $25 billion",
+    "employees": 84000,
+    "website": "http://www.db.com",
+    "newsItems": [
+      {
+        "title": "Marcus Chromik appointed as Chief Risk Officer of Deutsche Bank",
+        "link": "https://www.db.com/news/detail/20241212-marcus-chromik-appointed-as-chief-risk-officer-of-deutsche-bank?language_id=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "News",
+        "link": "https://www.db.com/media/news?language_id=1&tags=awards&kid=awards.ghp-en.navi",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Dominik Hennen to manage newly created Personal Banking unit",
+        "link": "https://www.db.com/news/detail/20230927-dominik-hennen-to-manage-newly-created-personal-banking-unit?language_id=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Volker Steuer appointed as Head of Human Resources",
+        "link": "https://www.db.com/news/detail/20231004-volker-steuer-appointed-as-head-of-human-resources?language_id=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Bank appoints Vathany Vijayaratna as CEO for Deutsche Bank UK and Ireland",
+        "link": "https://www.db.com/news/detail/20231114-deutsche-bank-appoints-vathany-vijayaratna-as-ceo-for-deutsche-bank-uk-and-ireland?language_id=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Bank news",
+        "link": "https://www.db.com/media/news?tags=personnelAnnouncements",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Bank news",
+        "link": "https://www.db.com/media/news",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "deutsche_boerse": {
+    "id": "deutsche_boerse",
+    "name": "Deutsche Boerse",
+    "ticker": "DB1",
+    "index": "DAX",
+    "industry": "Financial Services",
+    "description": "Deutsche Boerse is a leading global exchange organization, offering a range of products and services including trading and clearing platforms, settlement systems, and market data to financial institutions and individual investors. Their offerings cater predominantly to the financial services sector, providing infrastructure necessary for capital markets and financial transactions.",
+    "productsServices": [
+      "Exchange Trading",
+      "Clearing",
+      "Settlement",
+      "Market Data"
+    ],
+    "revenue": "",
+    "employees": 6400,
+    "website": "http://www.deutsche-boerse.com",
+    "newsItems": [
+      {
+        "title": "Deutsche Börse Group - Eurex opens its markets to a broader U.S. client base",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Eurex-opens-its-markets-to-a-broader-U.S.-client-base--4110330",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - Supervisory Board Chairman Martin Jetter to resign after the Annual General Meeting 2025",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Supervisory-Board-Chairman-Martin-Jetter-to-resign-after-the-Annual-General-Meeting-2025-4106056",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - Deutsche Börse Photography Foundation presents the exhibition “Look at Us. 25 Years of Art Collection Deutsche Börse”",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Deutsche-B-rse-Photography-Foundation-presents-the-exhibition-Look-at-Us.-25-Years-of-Art-Collection-Deutsche-B-rse--4110120",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - August 2024 figures at Eurex",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/August-2024-figures-at-Eurex-4095372",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - Cash market trading volumes in August 2024",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Cash-market-trading-volumes-in-August-2024-4084842",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - Two additions to MDAX, three to SDAX",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Two-additions-to-MDAX-three-to-SDAX-4095926",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - June 2024 figures at Eurex",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/June-2024-figures-at-Eurex-4022244",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - Cash market trading volumes in July 2024",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/Cash-market-trading-volumes-in-July-2024-4050528",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - BigRep SE: New entry in the General Standard of the Frankfurt Stock Exchange",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/BigRep-SE-New-entry-in-the-General-Standard-of-the-Frankfurt-Stock-Exchange-4047136",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Deutsche Börse Group - July 2024 figures at Eurex",
+        "link": "https://www.deutsche-boerse.com/dbg-en/media/press-releases/July-2024-figures-at-Eurex-4056538",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "deutsche_post_dhl": {
+    "id": "deutsche_post_dhl",
+    "name": "Deutsche Post DHL",
+    "ticker": "DHLGY",
+    "index": "DAX",
+    "industry": "Package/Freight Delivery",
+    "description": "Deutsche Post DHL is a global leader in the logistics industry, specializing in international shipping, courier services, and transportation. The company primarily targets businesses, offering solutions for parcel delivery, express mail, freight forwarding, and supply chain management.",
+    "productsServices": [
+      "Parcel Delivery",
+      "Express Mail",
+      "Freight Forwarding",
+      "Supply Chain Solutions",
+      "E-commerce Logistics"
+    ],
+    "revenue": "Approximately $80 billion",
+    "employees": 550000,
+    "website": "http://www.group.dhl.com",
+    "newsItems": [
+      {
+        "title": "Statement Vilnius",
+        "link": "https://group.dhl.com/en/media-relations/press-releases-teaser/dhl-group-newsflash.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Pressemitteilungen",
+        "link": "https://group.dhl.com/de/presse/pressemitteilungen.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Press releases",
+        "link": "https://group.dhl.com/en/media-relations/press-releases.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Corporate Newsletter",
+        "link": "https://group.dhl.com/en/media-relations/subscriptions/corporate-newsletter.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Press Offices",
+        "link": "https://group.dhl.com/en/media-relations/press-offices.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Express",
+        "link": "https://group.dhl.com/en/about-us/corporate-divisions/express.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "deutsche_telekom": {
+    "id": "deutsche_telekom",
+    "name": "Deutsche Telekom",
+    "ticker": "DTE",
+    "index": "DAX",
+    "industry": "Telecommunications",
+    "description": "Deutsche Telekom is a leading telecommunications provider based in Germany, offering a wide range of services including mobile communications, broadband, landlines, and digital solutions catering to both individual consumers and business clients globally.",
+    "productsServices": [
+      "Mobile Communications",
+      "Broadband",
+      "Landlines",
+      "Internet services",
+      "Digital solutions",
+      "IT services and consulting"
+    ],
+    "revenue": "",
+    "employees": 226291,
+    "website": "http://www.telekom.com",
+    "newsItems": [],
+    "executiveChanges": [
+      {
+        "name": "Natalie Knight",
+        "title": "Member of the Supervisory Board",
+        "action": "changed",
+        "date": "May 12 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "e_on": {
+    "id": "e_on",
+    "name": "E.ON",
+    "ticker": "EOAN",
+    "index": "DAX",
+    "industry": "Utilities",
+    "description": "E.ON is a leading energy company focused on power and gas distribution and solutions that cater to both private and commercial customers, emphasizing renewable and sustainable energy options.",
+    "productsServices": [
+      "Electricity generation",
+      "Natural gas distribution",
+      "Renewable energy",
+      "Energy storage solutions",
+      "Electricity and gas trading"
+    ],
+    "revenue": "Approximately $60 billion",
+    "employees": 75000,
+    "website": "http://www.eon.com",
+    "newsItems": [
+      {
+        "title": "E.ON postpones Annual Shareholders Meeting until mid-June 2020",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/eon-postpones-annual-shareholders-meeting-until-mid-june-2020.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "E.ON reaches another milestone in the integration of innogy",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-03-04-eon-reaches-another-milestone-in-the-integration-of-innogy.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "E.ON builds deep heat power plants in Sweden",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-03-03-eon-builds-deep-heat-power-plants-in-sweden.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "E.ON buys CO2 certificates for YouTube video",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-14-eon-buys-co2-certificates-for-youtube-video.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Waterways become climate-neutral transport routes of the future",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-13-waterways-become-climate-neutral-transport-routes-of-the-future.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "E.ON recognized as global leader for engaging as energy supplier on climate change",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-12-eon-recognized-as-global-leader-for-engaging-as-energy-supplier-on-climate-change.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New, innovative solution for ultra-fast charging electric vehicles",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-11-new-innovative-solution-for-ultra-fast-charging-electric-vehicles.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "E.ON discovers world's greenest data center in Grotach",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-07-eon-discovers-worlds-greenest-data-center-in-grotach.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New energy for a climate-neutral society",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-06-new-energy-for-a-climate-neutral-society.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "More than two thirds of German online users do not pay attention to energy consumption when streaming videos",
+        "link": "https://www.eon.com/en/about-us/media/press-release/2020/2020-02-04-more-than-two-thirds-of-german-online-users-do-not-pay-attention-to-energy-consumption.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "fresenius_medical_care": {
+    "id": "fresenius_medical_care",
+    "name": "Fresenius Medical Care",
+    "ticker": "FME",
+    "index": "DAX",
+    "industry": "Healthcare",
+    "description": "Fresenius Medical Care is a leading provider of dialysis services and products for patients with chronic kidney failure. They target healthcare facilities and patients directly, offering dialysis machines, dialyzers, and related disposables as their main products.",
+    "productsServices": [
+      "Dialysis machines",
+      "Dialyzers",
+      "Related disposables"
+    ],
+    "revenue": "Approximately $20 billion",
+    "employees": 120000,
+    "website": "http://www.freseniusmedicalcare.com",
+    "newsItems": [
+      {
+        "title": "Fresenius Medical Care appoints Joseph Turk as new Management Board Member for Care Enablement | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/joseph-turk-appointed-as-management-board-member-care-enablement/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care advances its FME Reignite strategy by increasing ownership in its Value-Based Care asset and appointing a new leader for the operating segment | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-advances-its-fme-reignite-strategy-by-increasing-ownership-in-its-value-based-care-asset-and-appointing-a-new-leader-for-the-operating-segment/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care Celebrates Nephrology Nurses Week with The CARE Award | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/nephrology-nurses-week-with-the-care-award/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care announces first tranche of its share buyback program of up to EUR 600 million as part of its new capital allocation framework | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-announces-first-tranche-of-its-share-buyback-program-of-up-to-eur-600-million/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care delivers strong organic revenue growth and double-digit operating income growth in the second quarter of 2025",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/q2-2025/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care’s Third-Party Clinical Research Organization Frenova Announces Strategic Collaboration Advancing Genomics-Driven, Precision Kidney Disease Care | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/third-party-clinical-research-organization-frenova-announces-strategic-collaboration-advancing-genomics-driven-precision-kidney-disease-care/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care Begins Broader U.S. Commercialization of 5008X™ CAREsystem, Achieves Key Milestones in Efforts to Introduce High-Volume Hemodiafiltration Dialysis Therapy to Individuals with Kidney Disease in the U.S. | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/fresenius-medical-care-begins-broader-us-commercialization-of-5008x-caresystem-achieves-key-milestones-in-efforts-to-introduce-high-volume-hemodiafiltration-dialysis-therapy-to-individuals-with-kidney-disease-in-the-us/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care Collaborates with Coordination of National Institutes of Health and Specialty Hospital to Extend Access to Innovative Dialysis Therapy in Mexico | Fresenius Medical CareBack ButtonSearch IconFilter Icon",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/extend-access-innovative-dialysis-therapy-mexico/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care Launches its Strategy FME Reignite with increased Profitability Aspirations, and a New Capital Allocation Framework to further enhance Value Creation | Fresenius Medical CareBack ButtonSearch IconFilter Icon",
+        "link": "https://freseniusmedicalcare.com/content/fresenius-medical-care/de/en/home/media/newsroom/strategy-fme-reignite-with-increased-profitability-aspirations-and-new-capital-allocation-framework-to-further-enhance-value-creation",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Fresenius Medical Care Launches its Strategy FME Reignite with increased Profitability Aspirations, and a New Capital Allocation Framework to further enhance Value Creation | Fresenius Medical Care",
+        "link": "https://freseniusmedicalcare.com/en/media/newsroom/strategy-fme-reignite-with-increased-profitability-aspirations-and-new-capital-allocation-framework-to-further-enhance-value-creation/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Anke Schmidt",
+        "title": "Chief Communications Officer",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "fresenius_se": {
+    "id": "fresenius_se",
+    "name": "Fresenius SE",
+    "ticker": "FRE",
+    "index": "DAX",
+    "industry": "Medical Equipment",
+    "description": "Fresenius SE is a healthcare company that offers a wide range of medical and healthcare products and services, primarily focusing on hospital management, dialysis, and medical devices. Its target customers include hospitals, dialysis clinics, and healthcare providers worldwide.",
+    "productsServices": [
+      "Dialysis services",
+      "Hospital operations",
+      "Medical devices",
+      "Clinical nutrition",
+      "Infusion therapy"
+    ],
+    "revenue": "Approximately $40 billion",
+    "employees": 310000,
+    "website": "http://www.fresenius.com",
+    "newsItems": [],
+    "executiveChanges": [
+      {
+        "name": "Anke Schmidt",
+        "title": "Chief Communications Officer",
+        "action": "changed",
+        "date": "July 6 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "hannover_re": {
+    "id": "hannover_re",
+    "name": "Hannover Re",
+    "ticker": "HVRRY",
+    "index": "DAX",
+    "industry": "Reinsurance",
+    "description": "Hannover Re is one of the largest reinsurance companies globally, providing a broad range of reinsurance products and services to insurance companies worldwide. They tailor reinsurance solutions for life and health insurance as well as property and casualty insurance, serving clients to manage risk and enhance financial stability.",
+    "productsServices": [
+      "Life & Health Reinsurance",
+      "Property & Casualty Reinsurance"
+    ],
+    "revenue": "Approximately $25 billion",
+    "employees": 3400,
+    "website": "http://www.hannover-re.com",
+    "newsItems": [
+      {
+        "title": "Hannover Rück sieht weiterhin hohe Nachfrage nach hochwertigem Rückversicherungsschutz - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2024/hannover-rueck-sieht-weiterhin-hohe-nachfrage-nach-hochwertigem-rueckversicherungsschutz/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hannover Rück erzielt im ersten Quartal Nettokonzerngewinn von 480 Mio EUR trotz hoher Leistungen für Waldbrände in Kalifornien - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2025/hannover-rueck-erzielt-im-ersten-quartal-nettokonzerngewinn-von-480-mio-eur-trotz-hoher-leistungen-fuer-waldbraende-in-kalifornien/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hauptversammlung der Hannover Rück SE stimmt Dividendenerhöhung auf 9,00 EUR zu - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2025/hauptversammlung-der-hannover-rueck-se-stimmt-dividendenerhoehung-auf-9-00-eur-zu/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hannover Rück steigert Prämienvolumen in der Erneuerung und erreicht 2024 einen Konzerngewinn von 2,3 Mrd. EUR - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2025/hannover-rueck-steigert-praemienvolumen-in-der-erneuerung-und-erreicht-2024-einen-konzerngewinn-von-2-3-mrd-eur/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Presse: Verfolgen Sie unsere Updates und Neuigkeiten - Hannover Re",
+        "link": "https://www.hannover-re.com/de/presse/unternehmensnachrichten/?page=2",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hannover Rück hebt Gewinnziel für 2024 an und veröffentlicht Ziele für 2025 - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2024/quartalsmitteilung-zum-30-september-2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hannover Rück erhöht Dividende nach sehr erfolgreichem Geschäftsjahr 2024 deutlich - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2025/geschaeftsbericht-2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Ad-hoc-Mitteilung nach Art. 17 MAR: Hannover Rück SE: Jean-Jacques Henchoz übergibt Vorstandsvorsitz am 1. April 2025 an Clemens Jungsthöfel - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2024/ad-hoc-mitteilung-nach-art-17-mar/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "- Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2024/es-rueck-rechnet-mit-besseren-preisen-und-konditionen-in-deutschland/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Jean-Jacques Henchoz übergibt an Clemens Jungsthöfel - Hannover Re",
+        "link": "https://www.hannover-re.com/de/news/2024/jean-jacques-henchoz-uebergibt-vorstandsvorsitz-am-1-april-2025-an-clemens-jungsthoefel/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Michael Pickel",
+        "title": "Member of the Executive Board, Property and Casualty Target Markets Director",
+        "action": "changed",
+        "date": "April 8 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "heidelberg_materials": {
+    "id": "heidelberg_materials",
+    "name": "Heidelberg Materials",
+    "ticker": "HEI",
+    "index": "DAX",
+    "industry": "Materials",
+    "description": "Heidelberg Materials, formerly HeidelbergCement, is a global leader in aggregates, cement, and ready-mixed concrete production, serving construction professionals and do-it-yourself builders worldwide.",
+    "productsServices": [
+      "Aggregates",
+      "Cement",
+      "Ready-mixed concrete"
+    ],
+    "revenue": "",
+    "employees": 55000,
+    "website": "http://heidelbergmaterials.com",
+    "newsItems": [
+      {
+        "title": "Press releases",
+        "link": "https://www.heidelbergmaterials.com/en/media/press-releases?page=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "X",
+        "link": "https://twitter.com/intent/tweet?text=Press%20releases&url=https%3A//www.heidelbergmaterials.com/en/media/press-releases&status=Press%20releases%20https%3A//www.heidelbergmaterials.com/en/media/press-releases",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "LinkedIn Login, Sign in | LinkedIn",
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.heidelbergmaterials.com/en/media/press-releases&title=Press%20releases&source=https%3A//www.heidelbergmaterials.com/en/media/press-releases",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Share on WhatsApp",
+        "link": "https://api.whatsapp.com/send?text=Press%20releases%20https%3A//www.heidelbergmaterials.com/en/media/press-releases",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Log in or sign up to view",
+        "link": "https://www.facebook.com/share.php?u=https%3A//www.heidelbergmaterials.com/en/media/press-releases&title=Press%20releases",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Press Releases",
+        "link": "https://www.heidelbergmaterials.com/en/media/press-releases?block_config_key=archive_filter%3A20tr949qc8N60sJULMQfxiAv4tm6PaDpz7WSB4Yhl20&page=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Press Releases",
+        "link": "https://www.heidelbergmaterials.com/en/press-releases?block_config_key=MszFt8R-2UPByip794zRdlANCO3lWoZgGEihN5AFeIk&page=1",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Log in to XING",
+        "link": "https://www.xing.com/spi/shares/new?url=https%3A//www.heidelbergcement.com/en/press-photos",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "LinkedIn Login, Sign in | LinkedIn",
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.heidelbergcement.com/en/press-photos&title=Press%20Photos&source=https%3A//www.heidelbergcement.com/en/press-photos",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Share on WhatsApp",
+        "link": "https://api.whatsapp.com/send?text=Press%20Photos%20https%3A//www.heidelbergcement.com/en/press-photos",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "henkel_ag_co_": {
+    "id": "henkel_ag_co_",
+    "name": "Henkel AG & Co.",
+    "ticker": "HEN3",
+    "index": "DAX",
+    "industry": "Household Products",
+    "description": "Henkel AG & Co. specializes in adhesive technologies, beauty care, and laundry & home care products, serving both consumer and industrial markets around the globe. Their high-quality products aim to improve the lives of their customers and drive innovation in various sectors.",
+    "productsServices": [
+      "Adhesive Technologies",
+      "Beauty Care",
+      "Laundry & Home Care"
+    ],
+    "revenue": "20 billion EUR",
+    "employees": 53000,
+    "website": "http://www.henkel.com",
+    "newsItems": [
+      {
+        "title": "2022 Annual Report & Sus­tain­abil­ity Report",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2023-03-07-publication-of-2022-annual-report-and-sustainability-report-1803826",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Q3 2022 Statement",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-11-08-publication-q3-2022-statement-1767874",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Diversity, Equity & Inclusion",
+        "link": "https://www.henkel.com/press-and-media/facts-and-figures/diversity-equity-inclusion",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Henkel presents successful implementation of purposeful growth agenda and raises sales guidance for 2022",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-09-20-henkel-presents-successful-implementation-of-purposeful-growth-agenda-and-raises-sales-guidance-for-2022-1756018",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Half-year financial report 2022",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-08-15-publication-half-year-financial-report-2022-1707450",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Q1 2022 Statement",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-05-05-publication-q1-2022-statement-1655166",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Annual General Meeting 2022",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-04-04-annual-general-meeting-2022-1633456",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Henkel to stop investments in Russia",
+        "link": "https://www.henkel.com/press-and-media/press-releases-and-kits/2022-03-04-henkel-to-stop-investments-in-russia-1626160",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Press",
+        "link": "https://www.henkel.com/press-and-media?view=",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Download Center",
+        "link": "https://www.henkel.com/press-and-media/download-center?pageID=",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "infineon_technologies": {
+    "id": "infineon_technologies",
+    "name": "Infineon Technologies",
+    "ticker": "IFX",
+    "index": "DAX",
+    "industry": "Semiconductors",
+    "description": "Infineon Technologies is a leading provider of semiconductor solutions, focusing on automotive, power management, security, and chip card applications. It caters to a wide range of customers, particularly in the automotive and industrial sectors, helping to optimize efficiency and performance.",
+    "productsServices": [
+      "Automotive semiconductors",
+      "Power semiconductors",
+      "Security & chip card ICs",
+      "Microcontrollers"
+    ],
+    "revenue": "Approx $12 billion",
+    "employees": 50000,
+    "website": "http://www.infineon.com",
+    "newsItems": [
+      {
+        "title": "Infineon and ROHM collaborate on silicon carbide power | Infineon Technologies",
+        "link": "https://www.infineon.com/content/ifx/en/press-release/2025/INFXX202509-149.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon and ROHM collaborate on silicon carbide power | Infineon Technologies",
+        "link": "https://www.infineon.com/press-release/2025/INFXX202509-149",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon to sell its Bangkok/ Nonthaburi site to Malays | Infineon Technologies",
+        "link": "https://www.infineon.com/content/ifx/en/press-release/2025/INFXX202509-144.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon to sell its Bangkok/ Nonthaburi site to Malays | Infineon Technologies",
+        "link": "https://www.infineon.com/press-release/2025/INFXX202509-144",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon to start limited Share Buyback Program serving | Infineon Technologies",
+        "link": "https://www.infineon.com/content/ifx/en/press-release/2025/INFXX202509-143.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon to start limited Share Buyback Program serving | Infineon Technologies",
+        "link": "https://www.infineon.com/press-release/2025/INFXX202509-143",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Pressure sensors | Infineon Technologies",
+        "link": "https://www.infineon.com/product-table/pressure-sensors",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon to enable humanoid robots with precise motion | Infineon Technologies",
+        "link": "https://www.infineon.com/content/ifx/en/press-release/2025/INFXX202508-134.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon and SIHUB Partner to Foster Innovation in Viet | Infineon Technologies",
+        "link": "https://www.infineon.com/content/ifx/en/press-release/2025/INFXX202508-135.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Infineon and SIHUB Partner to Foster Innovation in Viet | Infineon Technologies",
+        "link": "https://www.infineon.com/press-release/2025/INFXX202508-135",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Chris Zegarelli",
+        "title": "Senior Vice President, Finance",
+        "action": "changed",
+        "date": "September 5 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "mercedes_benz_group": {
+    "id": "mercedes_benz_group",
+    "name": "Mercedes-Benz Group",
+    "ticker": "MBG",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Mercedes-Benz Group is a global automobile manufacturer known for its premium cars, trucks, and buses, targeting affluent individuals and commercial sectors. The company emphasizes luxury, engineering excellence, and innovation.",
+    "productsServices": [
+      "Luxury Vehicles",
+      "Commercial Vehicles",
+      "Electric Vehicles",
+      "Financial Services"
+    ],
+    "revenue": "Approximately $150 billion",
+    "employees": 170000,
+    "website": "http://www.group.mercedes-benz.com",
+    "newsItems": [
+      {
+        "title": "Page not available YET | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q2-2025/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Page not available YET | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q1-2025/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Full Year Results 2024 Mercedes-Benz Group | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "3rd Quarter Results 2024 | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q3-2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Pre-Close Call for Analysts and Investors | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q2-2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "1st Quarter Results 2024 | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q1-2024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Full Year Results 2023 Mercedes-Benz Group | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2023/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "3rd Quarter Results 2023 | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q3-2023/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Reports & News | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "2nd Quarter Results 2023 | Mercedes-Benz Group",
+        "link": "https://group.mercedes-benz.com/investors/reports-news/interim-reports/q2-2023/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "merck_kgaa": {
+    "id": "merck_kgaa",
+    "name": "Merck KGaA",
+    "ticker": "MRK",
+    "index": "DAX",
+    "industry": "Pharmaceuticals",
+    "description": "Merck KGaA, a leading science and technology company, operates in healthcare, life sciences, and performance materials, offering a broad range of innovative products and solutions in its pharmaceutical, chemicals, and biotech sectors to improve life quality worldwide.",
+    "productsServices": [
+      "Pharmaceuticals",
+      "Biopharmaceuticals",
+      "Life Science Tools",
+      "Specialty Chemicals",
+      "Liquid Crystals"
+    ],
+    "revenue": "18 billion USD (estimated)",
+    "employees": 58000,
+    "website": "http://www.merckgroup.com",
+    "newsItems": [
+      {
+        "title": "Half-Yearly Financial Report Q2/2023 | Merck",
+        "link": "https://www.merckgroup.com/en/media-center/press-kits/q2-2023.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Financial results 2021",
+        "link": "https://www.merckgroup.com/en/media-center/press-kits/q4-2021.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Q2 2021 Results",
+        "link": "https://www.merckgroup.com/en/media-center/press-kits/q2-2021.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Q1 2021 Results - Merck",
+        "link": "https://www.merckgroup.com/en/media-center/press-kits/q1-2021.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "News Section",
+        "link": "https://www.merckgroup.com/en/news.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "News - Merck weltweit",
+        "link": "https://www.merckgroup.com/de/news.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "David Weinreich",
+        "title": "Global Head, Research and Development and Chief Medical Officer",
+        "action": "changed",
+        "date": "September 9 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "mtu_aero_engines": {
+    "id": "mtu_aero_engines",
+    "name": "MTU Aero Engines",
+    "ticker": "MTX",
+    "index": "DAX",
+    "industry": "Aerospace",
+    "description": "MTU Aero Engines is a leading German manufacturer specializing in the design, development, and production of commercial and military aircraft engines. The company caters to various global aviation customers, providing innovative and reliable propulsion systems.",
+    "productsServices": [
+      "Commercial aircraft engines",
+      "Military aircraft engines",
+      "Component manufacturing",
+      "Maintenance, repair, and overhaul (MRO) services"
+    ],
+    "revenue": "Expected to be approximately 5 billion USD",
+    "employees": 10000,
+    "website": "http://www.mtu.de",
+    "newsItems": [
+      {
+        "title": "German Chancellor visits MTU - MTU Aero Engines360degreearrowdownarrowdownlightarrowleftarrowleftlightarrowrightarrowrightlightarrow_toparrowuparrowuplightcheckcirclecirclefullcloseGlobalNetworkdatadownexternalfacebookfactsfilterGroup_Outlinegrouphamburge",
+        "link": "https://www.mtu.de/newsroom/german-chancellor-visits-mtu/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "MTU Maintenance introduces SAF testing at its facility in Zhuhai",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-maintenance-introduces-saf-testing-at-its-facility-in-zhuhai/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Dr Johannes Bussmann to become new CEO of MTU Aero Engines AG",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/dr-johannes-bussmann-to-become-new-ceo-of-mtu-aero-engines-ag/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "EME Aero celebrates fifth anniversary",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/eme-aero-celebrates-fifth-anniversary/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "MTU Maintenance celebrates 25,000 shop visits",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-maintenance-celebrates-25000-shop-visits/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "MTU Aero Engines takes over 3D.aero",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-takes-over-3daero/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "MTU Aero Engines forecasts continued profitable growth in 2025",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-forecasts-continued-profitable-growth-in-2025-1/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Lars Wagner will not renew his term as CEO",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/lars-wagner-will-not-renew-his-term-as-ceo/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Lars Wagner will not renew his term as CEO",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/test-30102024/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "MTU Maintenance bolsters parts supply with Fort Worth warehouse",
+        "link": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-maintenance-bolsters-parts-supply-with-fort-worth-warehouse/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "munich_re": {
+    "id": "munich_re",
+    "name": "Munich Re",
+    "ticker": "MURGY",
+    "index": "DAX",
+    "industry": "Reinsurance",
+    "description": "Munich Re is a leading global provider of reinsurance, primary insurance, and insurance-related risk solutions. Catering to a diverse client base including insurance companies, corporations, and public sector clients, Munich Re offers services such as risk assessment, claims management, and consulting.",
+    "productsServices": [
+      "Reinsurance",
+      "Primary Insurance",
+      "Risk Solutions"
+    ],
+    "revenue": "",
+    "employees": 39000,
+    "website": "http://www.munichre.com",
+    "newsItems": [
+      {
+        "title": "Natural catastrophe review 2018 | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2019/2019-01-08-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Supervisory Board appoints Nicholas J. Gartside as CIO | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2019/2019-01-07-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Munich Re affirms profit guidance despite natural catastrophes – quarterly profit of €483m | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-11-07-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Munich Re acquires tech company relayr | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-09-04-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Growing threat from cyber risks.",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-09-09-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Munich Re generates profit of €728m in second quarter | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-08-08-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "New solutions for the future of manufacturing: SmartFactory | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-06-21-press-release/index.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Munich Re to pay out €1.3bn to shareholders | Munich Re",
+        "link": "https://www.munichre.com/en/media-relations/publications/press-releases/2018/2018-04-25-press-release/index.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "porsche_ag": {
+    "id": "porsche_ag",
+    "name": "Porsche AG",
+    "ticker": "P911",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Porsche SE is one of the...",
+    "productsServices": [
+      "Dax 40;",
+      "Forbes Global 2000 (#1488);",
+      "Stoxx 600;",
+      "TOB Iconic 10,000."
+    ],
+    "revenue": "",
+    "employees": null,
+    "website": "http://www.porsche.com/germany/",
+    "newsItems": [
+      {
+        "title": "Porsche expands its individualisation offering in the Netherlands",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-exclusive-manufaktur-gelderland-netherlands-40704.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche unveils final PEC Singapore concept and revives Renndienst legacy",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-experience-center-singapore-renndienst-raceborn-40728.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche helps create unforgettable experiences for children with critical illnesses",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-make-a-wish-children-with-critical-illnesses-40684.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche Engineering and Porsche Digital are evaluating consolidation",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-engineering-digital-evaluate-consolidation-40682.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche AG sets final steps in the realignment of its product strategy",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-realignment-product-strategy-40594.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hero, rebel and creator: Porsche's design identity in a nutshell",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-design-identity-strategy-911-turbo-s-40505.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Open Space at IAA Mobility in Munich: a strong brand presence under the Porsche crest",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-iaa-mobility-munich-open-space-40484.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche focuses battery activities on cell and system development",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-cellforce-group-focusing-battery-activities-40344.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Apply now for the AI Impact Award 2026",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-consulting-ai-impact-award-2026-40404.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "“Almost like a festival”: Robert Ader on IAA Mobility 2025",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-robert-ader-ceo-interview-iaa-mobility-2025-40425.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "porsche_se": {
+    "id": "porsche_se",
+    "name": "Porsche SE",
+    "ticker": "POAHY",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Porsche SE is one of the...",
+    "productsServices": [
+      "Dax 40;",
+      "Forbes Global 2000 (#1488);",
+      "Stoxx 600;",
+      "TOB Iconic 10,000."
+    ],
+    "revenue": "",
+    "employees": null,
+    "website": "http://www.porsche.com/germany/",
+    "newsItems": [
+      {
+        "title": "Porsche expands its individualisation offering in the Netherlands",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-exclusive-manufaktur-gelderland-netherlands-40704.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche unveils final PEC Singapore concept and revives Renndienst legacy",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-experience-center-singapore-renndienst-raceborn-40728.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche helps create unforgettable experiences for children with critical illnesses",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-make-a-wish-children-with-critical-illnesses-40684.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche Engineering and Porsche Digital are evaluating consolidation",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-engineering-digital-evaluate-consolidation-40682.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche AG sets final steps in the realignment of its product strategy",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-realignment-product-strategy-40594.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Hero, rebel and creator: Porsche's design identity in a nutshell",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-design-identity-strategy-911-turbo-s-40505.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Open Space at IAA Mobility in Munich: a strong brand presence under the Porsche crest",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-iaa-mobility-munich-open-space-40484.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Porsche focuses battery activities on cell and system development",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-cellforce-group-focusing-battery-activities-40344.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Apply now for the AI Impact Award 2026",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-consulting-ai-impact-award-2026-40404.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "“Almost like a festival”: Robert Ader on IAA Mobility 2025",
+        "link": "https://newsroom.porsche.com/en/2025/company/porsche-robert-ader-ceo-interview-iaa-mobility-2025-40425.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "qiagen": {
+    "id": "qiagen",
+    "name": "Qiagen",
+    "ticker": "QGEN",
+    "index": "DAX",
+    "industry": "Biotechnology",
+    "description": "Qiagen is a leading global provider of sample and assay technologies for molecular diagnostics, applied testing, academic and pharmaceutical research. Their products are designed to enable biological sample preparation, separation, purification, and testing for various disease pathogens and genetic conditions, serving laboratories, academic institutions, and healthcare facilities worldwide.",
+    "productsServices": [
+      "DNA Sequencing Kits",
+      "RNA Extraction Kits",
+      "PCR Reagents",
+      "Molecular Diagnostic Tests",
+      "Bioinformatics Solutions"
+    ],
+    "revenue": "Approximately $2.1 billion",
+    "employees": 5800,
+    "website": "http://www.qiagen.com",
+    "newsItems": [
+      {
+        "title": "QIAGEN N.V. Announces Conversion Price of New Net Share Settled Convertible Bonds",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-N-V--Announces-Conversion-Price-of-New-Net-Share-Settled-Convertible-Bonds/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN Gains U.S. Clearance of Higher-Throughput QIAstat-Dx Rise, Expanding Patient Access to Rapid Syndromic Testing",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-Gains-U-S--Clearance-of-Higher-Throughput-QIAstat-Dx-Rise-Expanding-Patient-Access-to-Rapid-Syndromic-Testing/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN N.V. Launches Non-US Offering of Net Share Settled Convertible Bonds",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-N-V--Launches-Non-US-Offering-of-Net-Share-Settled-Convertible-Bonds/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN Secures European CE-IVDR Certification for Full QIAstat-Dx Portfolio",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-Secures-European-CE-IVDR-Certification-for-Full-QIAstat-Dx-Portfolio/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN N.V. Announces Successful Placement of New Net Share Settled Convertible Bonds",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-N-V--Announces-Successful-Placement-of-New-Net-Share-Settled-Convertible-Bonds/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN exceeds outlook for Q2 2025 with solid growth and improved profitability",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-exceeds-outlook-for-Q2-2025-with-solid-growth-and-improved-profitability/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN Expands NGS Portfolio with Launch of QIAseq xHYB Long Read Panels",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-Expands-NGS-Portfolio-with-Launch-of-QIAseq-xHYB-Long-Read-Panels/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN N.V. to Release Results for Q2 2025 and Hold Webcast",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-N-V--to-Release-Results-for-Q2-2025-and-Hold-Webcast/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN announces adjustment of conversion price under its US$500,000,000 Convertible Bonds due 2027",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-announces-adjustment-of-conversion-price-under-its-US500000000-Convertible-Bonds-due-2027/default.aspx",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "QIAGEN announces adjustment of conversion price under its US$500,000,000 Convertible Bonds due 2031",
+        "link": "https://corporate.qiagen.com/English/newsroom/press-releases/press-release-details/2025/QIAGEN-announces-adjustment-of-conversion-price-under-its--US500000000-Convertible-Bonds-due-2031/default.aspx",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Christine Ginocchio",
+        "title": "Chief Medical Officer",
+        "action": "changed",
+        "date": "August 25 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "rheinmetall": {
+    "id": "rheinmetall",
+    "name": "Rheinmetall",
+    "ticker": "RHM",
+    "index": "DAX",
+    "industry": "Defense & Space",
+    "description": "Rheinmetall AG is a leading international technology group serving the defense and automotive market. With its defense sector, they produce military vehicles, weapons, ammunition, and electronic warfare systems, catering primarily to national governments and military organizations.",
+    "productsServices": [
+      "Military vehicles",
+      "Weapons",
+      "Ammunition",
+      "Electronic warfare systems"
+    ],
+    "revenue": "",
+    "employees": 25000,
+    "website": "http://www.rheinmetall.com",
+    "newsItems": [
+      {
+        "title": "Latvia orders ammunition factory from Rheinmetall",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-25-latvia-orders-ammunition-factory-from-rheinmetall",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall extends partnership with DEG",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-19-rheinmetall-extends-partnership-with-deg",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall reaches agreement with Lürssen on acquisition of Naval Vessels Lürssen (NVL)",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-15-rheinmetall-reaches-agreement-with-luerssen-on-acquisition-of-naval-vessels-luerssen-(nvl)",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall at DSEI 2025",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-03-rheinmetall-at-dsei-2025",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall builds ammunition disposal facility",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-03-rheinmetall-builds-ammunition-disposal-facility",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "A new era at Rheinmetall: Ammunition factory opening in Unterlüß",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-05-factory-opening-in-unterluess",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall and Andøya Space strengthen European space capabilities",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-01-rheinmetall-and-andoya-space-strengthen-european-space-capabilities",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Change in Rheinmetall AG's Executive Board",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/08/2025-08-14-change-on-the-board-of-management-of-rheinmetall-ag",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Rheinmetall receives maintenance contract for Czech Leopard 2A4 tanks",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/08/2025-08-13-rheinmetall-receives-maintenance-contract-for-czech-leopard-2a4-tanks",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "American Rheinmetall expands rubber product portfolio",
+        "link": "https://www.rheinmetall.com/en/media/news-watch/news/2025/08/2025-08-08-american-rheinmetall-expands-rubber-portfolio",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "rwe": {
+    "id": "rwe",
+    "name": "RWE",
+    "ticker": "RWE",
+    "index": "DAX",
+    "industry": "Energy",
+    "description": "RWE is a leading energy company specializing in renewable and conventional power generation, energy trading, and supplying energy to residential, commercial, and industrial customers. With a strong focus on sustainability, RWE is transitioning towards renewable energies to address global climate challenges.",
+    "productsServices": [
+      "Renewable energy",
+      "Conventional power generation",
+      "Energy trading",
+      "Electricity supply",
+      "Gas supply"
+    ],
+    "revenue": "Approximately 20 billion EUR",
+    "employees": 20000,
+    "website": "http://www.rwe.com",
+    "newsItems": [
+      {
+        "title": "LinkedIn Login, Sign in | LinkedIn",
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3ftechnology%5b0%5d%3d%257B4A4C3CC4-ADA6-4370-808E-7FE959D618C5%257D&title=Press+%26+News&summary=Press+%26+News",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "X",
+        "link": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3ftechnology%5b0%5d%3d%257B4A4C3CC4-ADA6-4370-808E-7FE959D618C5%257D",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Log in or sign up to view",
+        "link": "http://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3ftechnology%5b0%5d%3d%257B4A4C3CC4-ADA6-4370-808E-7FE959D618C5%257D&",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Log in or sign up to view",
+        "link": "http://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fdate-from%3d2019-01-01%26date-until%3d2025-07-07%26DateRange%3d01.01.2022-01.05.2025%26list1%3d*%26list2%3d*%26list3%3d*&",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "LinkedIn Login, Sign in | LinkedIn",
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fdate-from%3d2019-01-01%26date-until%3d2025-07-07%26DateRange%3d01.01.2022-01.05.2025%26list1%3d*%26list2%3d*%26list3%3d*&title=Press+%26+News&summary=Press+%26+News",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fdate-from%3d2019-01-01%26date-until%3d2025-07-07%26DateRange%3d01.01.2022-01.05.2025%26list1%3d*%26list2%3d*%26list3%3d*",
+        "link": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fdate-from%3d2019-01-01%26date-until%3d2025-07-07%26DateRange%3d01.01.2022-01.05.2025%26list1%3d*%26list2%3d*%26list3%3d*",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "LinkedIn Login, Sign in | LinkedIn",
+        "link": "https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2022-21.07.2022%26list1%3d*%26list2%3d*%26list3%3d*&title=Press+%26+News&summary=Press+%26+News",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2022-21.07.2022%26list1%3d*%26list2%3d*%26list3%3d*",
+        "link": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2022-21.07.2022%26list1%3d*%26list2%3d*%26list3%3d*",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Log in or sign up to view",
+        "link": "http://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2022-21.07.2022%26list1%3d*%26list2%3d*%26list3%3d*&",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2024-31.12.2024%26list1%3d*%26list2%3d*%26list3%3d*",
+        "link": "https://twitter.com/intent/tweet?text=Press+%26+News+https%3a%2f%2fwww.rwe.com%2fen%2fpress%2f%3fDateRange%3d01.01.2024-31.12.2024%26list1%3d*%26list2%3d*%26list3%3d*",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "sap": {
+    "id": "sap",
+    "name": "SAP",
+    "ticker": "SAP",
+    "index": "DAX",
+    "industry": "Software",
+    "description": "SAP is a global leader in enterprise resource planning (ERP) software, providing a diverse range of software solutions that cater to various business processes, including finance, logistics, human resources, and customer relationship management. SAP’s solutions are designed to meet the needs of enterprises of all sizes across various industries, helping them to enhance their operational efficiency and boost productivity.",
+    "productsServices": [
+      "ERP and Finance",
+      "CRM and Customer Experience",
+      "Network and Spend Management",
+      "Digital Supply Chain",
+      "HR and People Engagement",
+      "Business Technology Platform"
+    ],
+    "revenue": "Approximately $35 billion",
+    "employees": 105000,
+    "website": "http://www.sap.com/corporate",
+    "newsItems": [
+      {
+        "title": "SAP Helps Roca Group Run at Its Best",
+        "link": "https://news.sap.com/2024/11/sap-helps-roca-group-run-its-best/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SAP Spend Connect Live Hits the Innovation Jackpot",
+        "link": "https://news.sap.com/2024/11/sap-spend-connect-live-hits-innovation-jackpot/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SAP S/4HANA Cloud Is a Leader in 2024 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric Enterprises and 2024 Gartner® Magic Quadrant™ for Cloud ERP for Product-Centric Enterprises",
+        "link": "https://news.sap.com/2024/11/sap-a-leader-2024-gartner-magic-quadrant-cloud-erp-for-service-centric-enterprises-product-centric-enterprises/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Bringing Social Impact and Employee Development Together for Business Success",
+        "link": "https://news.sap.com/2024/11/sap-csr-social-impact-employee-development-business-success/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Digital Excellence Accelerates Growth for SAP Partner Inetum",
+        "link": "https://news.sap.com/2024/11/inetum-digital-excellence-accelerates-growth/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SAP Build's Next Leap: Generative AI and ABAP",
+        "link": "https://news.sap.com/2024/10/sap-build-generative-ai-abap/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SAP Supercharges Copilot Joule with Collaborative Capabilities to Ignite Enterprise AI Revolution",
+        "link": "https://news.sap.com/2024/10/sap-teched-copilot-joule-collaborative-capabilities-enterprise-ai/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SAP Business AI: Release Highlights Q3 2024",
+        "link": "https://news.sap.com/2024/10/sap-business-ai-q3-release/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Navigating the Path to Decent Work and Reducing Youth Unemployment",
+        "link": "https://news.sap.com/2024/09/navigating-decent-work-reducing-youth-unemployment/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "AI and the Future of Work: Interview with SAP's Christian Schmeichel",
+        "link": "https://news.sap.com/2024/09/ai-and-future-of-work-interview-christian-schmeichel/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Liz Moran",
+        "title": "Vice President and Global Head of Talent Management and People Development",
+        "action": "changed",
+        "date": "June 29 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "sartorius": {
+    "id": "sartorius",
+    "name": "Sartorius",
+    "ticker": "SRT",
+    "index": "DAX",
+    "industry": "Healthcare",
+    "description": "Sartorius is a leading provider of pharmaceutical and laboratory equipment, specializing in biopharmaceutical research and production technologies. Their products mainly serve the biotech industry and academic research institutions, focusing on filtration systems, fermentation, fluid management, and laboratory instrumentation.",
+    "productsServices": [
+      "Bioprocess Solutions",
+      "Lab Products & Services"
+    ],
+    "revenue": "Approximately $3.5 billion",
+    "employees": 12000,
+    "website": "http://www.sartorius.com",
+    "newsItems": [
+      {
+        "title": "Partnering for Better Health: Empowering Pharmaceutical Training in East Africa",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/partnering-for-better-health-empowering-pharmaceutical-training-in-east-africa-1659538",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Michael Grosse to succeed Joachim Kreuzburg as Chief Executive Officer of Sartorius AG",
+        "link": "https://www.sartorius.com/en/company/newsroom/corporate-news/1657934-1657934",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Part of the Solution: How Purification Experts Make Novel Drugs Safe for Use",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/part-of-the-solution-how-purification-experts-make-novel-drugs-safe-for-use-1612156",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Michael Grosse to become Chief Executive Officer of Sartorius AG",
+        "link": "https://www.sartorius.com/en/company/newsroom/corporate-news/sartorius-ag-06-12-2024-en-1658126",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "From Research to Real-World Impact",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/mcmaster-from-research-to-real-world-impact-1651672",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "On the Path to Circularity: Sartorius and Covestro Prove the Recycling Potential of Small-Scale Bioreactors",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/working-on-the-future-of-plastics-recycling-in-biopharma-1652138",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Sartorius Stedim Biotech opens new Center for Bioprocess Innovation in Marlborough, USA",
+        "link": "https://www.sartorius.com/en/company/newsroom/corporate-news/sartorius-stedim-biotech-opens-new-center-for-bioprocess-innovation-in-marlborough-usa-1654266",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Overcoming Animal Testing with Advanced Cell Models",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/overcoming-animal-testing-with-advanced-cell-models-1652000",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Shaping an Inclusive and Diverse Culture: Sartorius’ Employee Resource Groups",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/shaping-an-inclusive-and-diverse-culture-sartorius-employee-resource-groups-1651192",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Science Journalist Wins LifeScienceXplained 2024",
+        "link": "https://www.sartorius.com/en/company/newsroom/blog/lifesciencexplained-sartorius-award-for-new-communications-2024-1651134",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "siemens": {
+    "id": "siemens",
+    "name": "Siemens",
+    "ticker": "SIE",
+    "index": "DAX",
+    "industry": "Electrical & Electronic Components",
+    "description": "Siemens is a global technology powerhouse that operates in various sectors including electrification, automation, and digitalization. It offers products and solutions for energy generation and transmission, industrial automation, building technologies, mobility, healthcare, and consumer electronics. Its primary customers include industries, infrastructure providers, and healthcare facilities.",
+    "productsServices": [
+      "Industrial Automation",
+      "Energy",
+      "Healthcare",
+      "Infrastructure",
+      "Consumer Electronics"
+    ],
+    "revenue": "70 billion euros",
+    "employees": 303000,
+    "website": "http://www.siemens.com",
+    "newsItems": [
+      {
+        "title": "Akdoğan Tren Kargo chooses Siemens Mobility – Vectron goes Türkiye | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/akdogan-tren-kargo-chooses-siemens-mobility-vectron-goes-turkiye",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens eMobility unveils SICHARGE Flex | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/siemens-emobility-unveils-sicharge-flex",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "SICHARGE FLEX: Siemens unveils Next-Gen EV Charging System for the Megawatt era | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/sicharge-flex-siemens-unveils-next-gen-ev-charging-system-megawatt-era",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Optimally Connected, Faster, More Reliable: VGF and Siemens Mobility Present Milestone in Track Equipment with CBTC | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/optimally-connected-faster-more-reliable-vgf-and-siemens-mobility-present-milestone",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens and Machine Builders Agree on Groundbreaking Data Alliance | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/siemens-and-machine-builders-agree-groundbreaking-data-alliance",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Mobility announces changes to Managing Board | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/siemens-mobility-announces-changes-managing-board",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "FIA selects Siemens as Official Digital Twin Sponsor | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/fia-selects-siemens-official-digital-twin-sponsor",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens and TRUMPF partner to accelerate digital manufacturing and AI readiness | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/siemens-and-trumpf-partner-accelerate-digital-manufacturing-and-ai-readiness",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens technology drives maritime innovation in Bluegame’s new yacht model | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/siemens-technology-drives-maritime-innovation-bluegames-new-yacht-model",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Premiere at IAA: Walk-in Model shows Munich’s new XXL S-Bahn | Press | Company | Siemens",
+        "link": "https://press.siemens.com/global/en/pressrelease/premiere-iaa-walk-model-shows-munichs-new-xxl-s-bahn",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Vasi Philomin",
+        "title": "Executive Vice President and Head of Data and Artificial Intelligence",
+        "action": "changed",
+        "date": "July 1 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "siemens_energy": {
+    "id": "siemens_energy",
+    "name": "Siemens Energy",
+    "ticker": "ENR",
+    "index": "DAX",
+    "industry": "Energy",
+    "description": "Siemens Energy focuses on products and solutions related to energy production, including gas and steam turbines, generators, and renewable energy solutions like wind turbines and energy storage systems. Their main customers include power utility companies, independent power producers, and industrial manufactures.",
+    "productsServices": [
+      "Gas turbines",
+      "Steam turbines",
+      "Generators",
+      "Wind turbines",
+      "Energy storage systems"
+    ],
+    "revenue": "",
+    "employees": 91000,
+    "website": "http://www.siemens-energy.com",
+    "newsItems": [
+      {
+        "title": "Siemens Energy invests €220 million",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-invests--220-million.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Strong quarterly results positions Siemens Energy towards the upper end of the full-year guidance range",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/strong-quarterly-results-positions-siemens-energy-towards-the-up.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Ad-hoc release Siemens Energy: Dividend restriction already lifted for FY 2025",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/Ad-hoc_release_Siemens_Energy_Dividend_restriction_already_lifted_for_FY2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Third Quarter Results FY 2025",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/third-quarter-results-fy-2025.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Energy business in India successfully listed",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/Energy_business_in_India_successfully_listed.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Energy secures investment grade rating from Moody’s",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/Siemens_Energy_secures_investment_grade_rating_from_Moodys.html",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Energy replaces federal guarantee with a new bank facility",
+        "link": "https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-replaces--federal-guarantee-with-a-new-bank-facil.html",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "siemens_healthineers": {
+    "id": "siemens_healthineers",
+    "name": "Siemens Healthineers",
+    "ticker": "SHL",
+    "index": "DAX",
+    "industry": "Healthcare",
+    "description": "Siemens Healthineers focuses on equipment and services for medical imaging, laboratory diagnostics, and hospital management. It caters to healthcare providers globally, aiming to enhance efficiency and improve patient outcomes.",
+    "productsServices": [
+      "Medical imaging equipment",
+      "Laboratory diagnostics",
+      "Point-of-care testing",
+      "Digital health services",
+      "Healthcare consulting"
+    ],
+    "revenue": "Approximately $23 billion USD",
+    "employees": 54000,
+    "website": "http://www.siemens-healthineers.com",
+    "newsItems": [
+      {
+        "title": "Video footage",
+        "link": "https://www.siemens-healthineers.com/press/press-videos",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "European Commission approves merger between Siemens Healthineers and Varian",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/eu",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Healthineers offers lab-based antigen test for high-throughput analyzers and expands COVID-19 test capacities",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/covid-19-lab-based-antigentest",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "COVID-19 Antigen Self-Test from Siemens Healthineers receives special approval in Germany for self-administration by lay persons",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/covid19-self-test",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Healthineers introduces new solutions for breast image reading and mammography workflow optimization",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/mammovista21",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Annual Shareholders’ Meeting 2021: COVID-19 pandemic underlines social relevance of Siemens Healthineers",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/pr-hv-2021",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Healthineers Annual Shareholders’ Meeting approves all agenda items by a large majority",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/pr-post-hv2021",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Siemens Healthineers and Kantonsspital Baden form long-term partnership for improved patient care",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/ksb",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Partnership between Manchester University NHS Foundation Trust and Siemens Healthineers set to transform care delivery",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/manchestermft",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Q1 results significantly better than market expectations; Outlook for FY2021 raised",
+        "link": "https://www.siemens-healthineers.com/press-room/press-releases/news21",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Vasi Philomin",
+        "title": "Executive Vice President and Head of Data and Artificial Intelligence",
+        "action": "changed",
+        "date": "July 1 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "symrise": {
+    "id": "symrise",
+    "name": "Symrise",
+    "ticker": "SYIEY",
+    "index": "DAX",
+    "industry": "Chemicals",
+    "description": "Symrise is a global supplier of fragrances, flavorings, cosmetic active ingredients, and raw materials, as well as functional ingredients. They cater to manufacturers in the food, beverage, and cosmetics industries, providing them with a diverse range of products to enhance both the scent and taste of their offerings.",
+    "productsServices": [
+      "Fragrances",
+      "Flavorings",
+      "Cosmetic Ingredients",
+      "Food Ingredients",
+      "Nutritional Supplements"
+    ],
+    "revenue": "Approximately EUR 4.0 billion",
+    "employees": 10000,
+    "website": "http://www.symrise.com",
+    "newsItems": [
+      {
+        "title": "https://www.symrise.com/newsroom/press-releases/dateMenuAjax.xml?archive=1&cObject-uid=6457&tx_news_pi1%5Baction%5D=dateMenu&tx_news_pi1%5Bcontroller%5D=News&year=2020&cHash=d446a16566a792829f7e41df3222e708",
+        "link": "https://www.symrise.com/newsroom/press-releases/dateMenuAjax.xml?archive=1&cObject-uid=6457&tx_news_pi1%5Baction%5D=dateMenu&tx_news_pi1%5Bcontroller%5D=News&year=2020&cHash=d446a16566a792829f7e41df3222e708",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise unveils Symvision AI™ – an AI-based multisource prediction tool for flavors, ingredients and claims",
+        "link": "https://www.symrise.com/newsroom/article/symrise-unveils-symvision-aitm-an-ai-based-multisource-prediction-tool-for-flavors-ingredients-and-claims/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "If sustainability had a scent … what would it smell like? Symrise attends Europe’s 1st climate adaptation conference THE SHIFT",
+        "link": "https://www.symrise.com/newsroom/article/if-sustainability-had-a-scent-what-would-it-smell-like-symrise-attends-europes-1st-climate-adaptation-conference-the-shift/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise has today announced a cash offer to the shareholders of Probi",
+        "link": "https://www.symrise.com/newsroom/article/symrise-has-today-announced-a-cash-offer-to-the-shareholders-of-probi/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Unleashing the full beauty of ONE Symrise, being and staying unique",
+        "link": "https://www.symrise.com/newsroom/article/unleashing-the-full-beauty-of-one-symrise-being-and-staying-unique/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise implements regenerative agriculture projects to support sustainable goals’ achievements",
+        "link": "https://www.symrise.com/newsroom/article/symrise-implements-regenerative-agriculture-projects-to-sup-port-sustainable-goals-achievements/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise exhibits at Gulfood Manufacturing 2024 with taste, nutrition and health food and beverages tailored to four regional personas",
+        "link": "https://www.symrise.com/newsroom/article/symrise-exhibits-at-gulfood-manufacturing-2024-with-taste-nutrition-and-health-food-and-beverages-tailored-to-four-regional-personas/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise continues strong profitable growth course",
+        "link": "https://www.symrise.com/newsroom/article/symrise-continues-strong-profitable-growth-course/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise launches active lifestyle solution and gut health innovations at SupplySide West",
+        "link": "https://www.symrise.com/newsroom/article/symrise-launches-active-lifestyle-solution-and-gut-health-innovations-at-supplyside-west/",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Symrise opens Scent & Care office in Barcelona, enhancing its leadership in quality, collaboration and innovation",
+        "link": "https://www.symrise.com/newsroom/article/symrise-opens-scent-care-office-in-barcelona-enhancing-its-leadership-in-quality-collaboration-and-innovation/",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Stefan Tittel",
+        "title": "Chief Information Officer and Corporate Vice President of Group Information Technology",
+        "action": "changed",
+        "date": "June 13 2025",
+        "summary": ""
+      },
+      {
+        "name": "Claus Oliver Schmidt",
+        "title": "Chief Quality and Regulatory Officer",
+        "action": "changed",
+        "date": "June 13 2025",
+        "summary": ""
+      },
+      {
+        "name": "Mauro Landgraf",
+        "title": "Vice President of Sales, South Latin America",
+        "action": "changed",
+        "date": "June 13 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "volkswagen_group": {
+    "id": "volkswagen_group",
+    "name": "Volkswagen Group",
+    "ticker": "VOW3",
+    "index": "DAX",
+    "industry": "Automotive",
+    "description": "Volkswagen Group is one of the world's leading automotive manufacturers, offering an extensive range of cars, trucks, buses, and motorcycles to cater to both individual consumers and commercial businesses across the globe.",
+    "productsServices": [
+      "Passenger Cars",
+      "Commercial Vehicles",
+      "Motorcycles",
+      "Financial Services"
+    ],
+    "revenue": "Approximately $300 billion",
+    "employees": 662575,
+    "website": "http://www.volkswagen-group.com",
+    "newsItems": [
+      {
+        "title": "Neue Talkreihe zur Ausstellung „ICONIC“ im DRIVE in Berlin – Auftakt mit „Herkunft, Herz, Haltung – Peemöllers HEIMAT-Talk“",
+        "link": "https://www.volkswagen-group.com/en/press-releases/neue-talkreihe-zur-ausstellung-iconic-im-drive-in-berlin-auftakt-mit-herkunft-herz-haltung-peemoellers-heimat-talk-19864",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "EV batteries drive the energy transition: Roland Berger study shows high potential of decentralized energy in Germany",
+        "link": "https://www.volkswagen-group.com/en/press-releases/ev-batteries-drive-the-energy-transition-roland-berger-study-shows-high-potential-of-decentralized-energy-in-germany-19871",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Karl Bernqvist new Chief Purchasing Officer at TRATON",
+        "link": "https://www.volkswagen-group.com/en/press-releases/karl-bernqvist-new-chief-purchasing-officer-at-traton-19870",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Semiconductors at the Core of Automotive Innovation: Volkswagen Group Highlights Procurement Strategy and Rivian Alliance at the IAA",
+        "link": "https://www.volkswagen-group.com/en/press-releases/semiconductors-at-the-core-of-automotive-innovation-volkswagen-group-highlights-procurement-strategy-and-rivian-alliance-at-the-iaa-19859",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Intelligent mobility for all: Volkswagen Group showcases innovative strength at the IAA",
+        "link": "https://www.volkswagen-group.com/en/press-releases/intelligent-mobility-for-all-volkswagen-group-showcases-innovative-strength-at-the-iaa-19776",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Volkswagen AG begrüßt mehr als 900 Nachwuchstalente zum Ausbildungs- und Studienstart",
+        "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-begruesst-mehr-als-900-nachwuchstalente-zum-ausbildungs-und-studienstart-19778",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Volkswagen Group erneuert Partnerschaft mit den Osterfestspielen Salzburg",
+        "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erneuert-partnerschaft-mit-den-osterfestspielen-salzburg-19780",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "More Efficient, Smarter, More Resilient: Volkswagen Group collaborates with AWS to help transform production for the age of AI",
+        "link": "https://www.volkswagen-group.com/en/press-releases/more-efficient-smarter-more-resilient-volkswagen-group-collaborates-with-aws-to-help-transform-production-for-the-age-of-ai-19774",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Elli launches Energy Trading as a Service - Empowering companies with green energy",
+        "link": "https://www.volkswagen-group.com/en/press-releases/elli-launches-energy-trading-as-a-service-empowering-companies-with-green-energy-19772",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Volkswagen supports remembrance work of the International Auschwitz Committee",
+        "link": "https://www.volkswagen-group.com/en/press-releases/volkswagen-supports-remembrance-work-of-the-international-auschwitz-committee-19682",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Yvonne Bettkober",
+        "title": "Head of Organizational Development and Transformation",
+        "action": "changed",
+        "date": "July 10 2025",
+        "summary": ""
+      },
+      {
+        "name": "Gunnar Kilian",
+        "title": "Member of the Management Board, Human Resources and Truck",
+        "action": "changed",
+        "date": "July 7 2025",
+        "summary": ""
+      }
+    ]
+  },
+  "vonovia_2": {
+    "id": "vonovia_2",
+    "name": "Vonovia",
+    "ticker": "VNA",
+    "index": "DAX",
+    "industry": "Real Estate",
+    "description": "Vonovia SE is a German real estate company that focuses on residential property management and modernization, primarily targeting tenants and real estate investors across Germany, Austria, and Sweden. The company strives to provide high-quality living spaces while promoting sustainable urban development.",
+    "productsServices": [
+      "Residential Property Management",
+      "Real Estate Sales",
+      "Property Modernization Services"
+    ],
+    "revenue": "",
+    "employees": 10000,
+    "website": "http://www.vonovia.de",
+    "newsItems": [
+      {
+        "title": "Vorgefertigt – nachhaltig – seriell - Vonovia modernisiert 74 Wohnungen in Garmisch-Partenkirchen",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vorgefertigt-nachhaltig-seriell-vonovia-modernisiert-74-wohnungen-in-garmisch-partenkirchen",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Europas führendes Wohnungsunternehmen feiert Doppeljubiläum",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/europas-fuehrendes-wohnungsunternehmen-feiert-doppeljubilaeum-10-jahre-vonovia-und-ein-jahrzehnt-erfolgreiche-dax-zugehoerigkeit",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Partnerschaft für Wärmepumpen-Cubes in Mehrfamilienhäusern",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vonovia-enercube-und-dfa-demonstrationsfabrik-aachen-starten-strategische-partnerschaft-zur-industrialisierung-von-waermepumpen-cubes-fuer-mehrfamil",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Vonovia unterstützt die Fußballerinnen des VfL Bochum",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vonovia-unterstuetzt-als-neuer-sponsoringpartner-die-fussballerinnen-des-vfl-bochum",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Vonovia platziert erfolgreich Anleihe in Höhe von 850 Mio. AUD am australischen Kapitalmarkt",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/erster-kangaroo-bond-begeben-vonovia-platziert-erfolgreich-anleihe-in-hoehe-von-850-mio.-aud-am-australischen-kapitalmarkt",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Vonovia investiert 2,5 Millionen in Dacherneuerungen in Frankfurt",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vonovia-investiert-2-5-millionen-in-dacherneuerungen-in-frankfurt",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Vonovia verzeichnet Gewinnwachstum von 11 % und hebt EBT-Prognose für 2025 um 100 Mio. € an",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vonovia-verzeichnet-gewinnwachstum-von-11-und-hebt-ebt-prognose-fuer-2025-um-100-mio.-an",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zweiter Bauabschnitt zur Neugestaltung im Korallusviertel gestartet",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/zweiter-bauabschnitt-zur-neugestaltung-im-korallusviertel-gestartet",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Vonovia modernisiert Quartier in Elstal: 70 Wohnungen erfolgreich saniert, 66 zusätzlich geschaffen",
+        "link": "https://www.vonovia.com/presse/pressemitteilungen/2025/vonovia-modernisiert-quartier-in-elstal-70-wohnungen-erfolgreich-saniert-66-zusaetzlich-geschaffen",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Informationen zum Beherrschungs- und Gewinnabführungsvertrag (EZMETAGROUP_0)",
+        "link": "https://www.vonovia.com/investoren/news-publikationen/informationen-zum-beherrschungs-und-gewinnabfuehrungsvertrag-bgav",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": []
+  },
+  "zalando": {
+    "id": "zalando",
+    "name": "Zalando",
+    "ticker": "ZAL",
+    "index": "DAX",
+    "industry": "Retail",
+    "description": "Zalando is a leading European online platform for fashion and lifestyle, offering a wide range of products including clothing, footwear, accessories, and beauty products aimed at a diverse urban clientele seeking convenient shopping solutions.",
+    "productsServices": [
+      "Clothing",
+      "Footwear",
+      "Accessories",
+      "Beauty Products"
+    ],
+    "revenue": "Estimated over €10 billion",
+    "employees": 14000,
+    "website": "http://www.zalando.de",
+    "newsItems": [
+      {
+        "title": "Pressekonferenz zum Strategie-Update 2024",
+        "link": "https://corporate.zalando.com/de/finanzen/pressekonferenz-zum-strategie-update-2024",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Jahrespressekonferenz 2023",
+        "link": "https://corporate.zalando.com/de/finanzen/jahrespressekonferenz-2023",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Newsroom | Zalando Corporate Website",
+        "link": "https://corporate.zalando.com/de/newsroom/news-stories?f%5B0%5D=topic%3A96",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Newsroom | Zalando Corporate Website",
+        "link": "https://corporate.zalando.com/de/newsroom/news-stories",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zalando und die Copenhagen Fashion Week nominieren TG Botanical, Selam Fessahaye und STAMM für den Sustainability Award",
+        "link": "https://corporate.zalando.com/de/newsroom/news-storys/zalando-und-die-copenhagen-fashion-week-nominieren-tg-botanical-selam",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Mehr Vielfalt: Zalando erweitert sein Markenangebot von und für unterrepräsentierte Gruppen",
+        "link": "https://corporate.zalando.com/de/newsroom/news-storys/mehr-vielfalt-zalando-erweitert-sein-markenangebot-von-und-fuer-unterrepraesentierte-gruppen",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zalando wächst im dritten Quartal und knackt die Marke von 50 Millionen aktiven Kund*innen",
+        "link": "https://corporate.zalando.com/de/investor-relations/news-stories/zalando-ergebnis-drittes-quartal-22",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zalando erweitert Sortiment um adaptive Mode, die sich an den Bedürfnissen von behinderten Menschen orientiert",
+        "link": "https://corporate.zalando.com/de/newsroom/news-storys/zalando-erweitert-sortiment-um-adaptive-mode-die-sich-den-beduerfnissen-von",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zalando beginnt neues Kapitel in strategischer Zusammenarbeit mit Nike Inc.",
+        "link": "https://corporate.zalando.com/de/newsroom/news-stories/zalando-erweiterte-partnerschaft-nike",
+        "date": "",
+        "summary": ""
+      },
+      {
+        "title": "Zalando Outlet Köln zieht in die Schildergasse",
+        "link": "https://corporate.zalando.com/de/newsroom/news-storys/zalando-outlet-koeln-zieht-die-schildergasse",
+        "date": "",
+        "summary": ""
+      }
+    ],
+    "executiveChanges": [
+      {
+        "name": "Przemek Czarnecki",
+        "title": "Vice President, Software Engineering",
+        "action": "changed",
+        "date": "February 27 2025",
+        "summary": ""
+      }
+    ]
+  }
+}

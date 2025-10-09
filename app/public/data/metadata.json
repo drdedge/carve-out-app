@@ -1,0 +1,568 @@
+{
+  "indexes": [
+    "DAX",
+    "Other"
+  ],
+  "signalTypes": [
+    "ANALYST_PRESSURE",
+    "CAPEX_SIGNAL",
+    "DIVESTMENT_SIGNAL",
+    "EXTERNAL_PRESSURE_SIGNAL",
+    "LEADERSHIP_SIGNAL",
+    "MANAGEMENT_LANGUAGE_SIGNAL",
+    "NEW_EXEC_SIGNAL",
+    "NONCORE_EVASIVE_SIGNAL",
+    "PORTFOLIO_SIMPLIFICATION_SIGNAL",
+    "SEGMENT_REPORTING_SIGNAL",
+    "STRATEGIC_REVIEW_SIGNAL"
+  ],
+  "sourceTypes": [
+    "analyst_report",
+    "earnings_call",
+    "financials",
+    "news_article",
+    "other",
+    "presentation",
+    "press_release",
+    "transcript"
+  ],
+  "companies": [
+    {
+      "id": "adidas_group",
+      "name": "Adidas Group",
+      "ticker": "ADS",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "airbus_2",
+      "name": "Airbus",
+      "ticker": "AIR",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "allianz_se",
+      "name": "Allianz SE",
+      "ticker": "ALV",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "basf",
+      "name": "BASF",
+      "ticker": "BAS",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "ticker": "BMW",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "bayer",
+      "name": "Bayer",
+      "ticker": "BAYN",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "beiersdorf",
+      "name": "Beiersdorf",
+      "ticker": "BEI",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "brenntag",
+      "name": "Brenntag",
+      "ticker": "BNTGF",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "commerzbank",
+      "name": "Commerzbank",
+      "ticker": "CBK",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "continental",
+      "name": "Continental",
+      "ticker": "CON",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "daimler_truck",
+      "name": "Daimler Truck",
+      "ticker": "DTG",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "deutsche_bank",
+      "name": "Deutsche Bank",
+      "ticker": "DBK",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "deutsche_boerse",
+      "name": "Deutsche Boerse",
+      "ticker": "DB1",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "deutsche_post_dhl",
+      "name": "Deutsche Post DHL",
+      "ticker": "DHLGY",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "deutsche_telekom",
+      "name": "Deutsche Telekom",
+      "ticker": "DTE",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "e_on",
+      "name": "E.ON",
+      "ticker": "EOAN",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "fresenius_medical_care",
+      "name": "Fresenius Medical Care",
+      "ticker": "FME",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "fresenius_se",
+      "name": "Fresenius SE",
+      "ticker": "FRE",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "hannover_re",
+      "name": "Hannover Re",
+      "ticker": "HVRRY",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "heidelberg_materials",
+      "name": "Heidelberg Materials",
+      "ticker": "HEI",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "henkel_ag_co_",
+      "name": "Henkel AG & Co.",
+      "ticker": "HEN3",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "infineon_technologies",
+      "name": "Infineon Technologies",
+      "ticker": "IFX",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "kingenta",
+      "name": "Kingenta",
+      "ticker": "002470.SZ",
+      "index": "Other",
+      "isDemo": false
+    },
+    {
+      "id": "mtu_aero_engines",
+      "name": "MTU Aero Engines",
+      "ticker": "MTX",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "mercedes_benz_group",
+      "name": "Mercedes-Benz Group",
+      "ticker": "MBG",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "merck_kgaa",
+      "name": "Merck KGaA",
+      "ticker": "MRK",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "munich_re",
+      "name": "Munich Re",
+      "ticker": "MURGY",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "philips",
+      "name": "Philips",
+      "ticker": "PHIA",
+      "index": "Other",
+      "isDemo": false
+    },
+    {
+      "id": "porsche_ag",
+      "name": "Porsche AG",
+      "ticker": "P911",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "porsche_se",
+      "name": "Porsche SE",
+      "ticker": "POAHY",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "qiagen",
+      "name": "Qiagen",
+      "ticker": "QGEN",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "rwe",
+      "name": "RWE",
+      "ticker": "RWE",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "rheinmetall",
+      "name": "Rheinmetall",
+      "ticker": "RHM",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "ticker": "SAP",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "sartorius",
+      "name": "Sartorius",
+      "ticker": "SRT",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "siemens",
+      "name": "Siemens",
+      "ticker": "SIE",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "siemens_energy",
+      "name": "Siemens Energy",
+      "ticker": "ENR",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "siemens_healthineers",
+      "name": "Siemens Healthineers",
+      "ticker": "SHL",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "symrise",
+      "name": "Symrise",
+      "ticker": "SYIEY",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "volkswagen_group",
+      "name": "Volkswagen Group",
+      "ticker": "VOW3",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "vonovia_2",
+      "name": "Vonovia",
+      "ticker": "VNA",
+      "index": "DAX",
+      "isDemo": true
+    },
+    {
+      "id": "zalando",
+      "name": "Zalando",
+      "ticker": "ZAL",
+      "index": "DAX",
+      "isDemo": true
+    }
+  ],
+  "periods": [
+    {
+      "id": "Q1-2020",
+      "display": "Q1 2020",
+      "year": 2020,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2020-03",
+      "raw": "Q1'20"
+    },
+    {
+      "id": "Q2-2020",
+      "display": "Q2 2020",
+      "year": 2020,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2020-06",
+      "raw": "Q2'20"
+    },
+    {
+      "id": "Q3-2020",
+      "display": "Q3 2020",
+      "year": 2020,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2020-09",
+      "raw": "Q3'20"
+    },
+    {
+      "id": "Q4-2020",
+      "display": "Q4 2020",
+      "year": 2020,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2020-12",
+      "raw": "Q4'20"
+    },
+    {
+      "id": "Q1-2021",
+      "display": "Q1 2021",
+      "year": 2021,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2021-03",
+      "raw": "Q1'21"
+    },
+    {
+      "id": "Q2-2021",
+      "display": "Q2 2021",
+      "year": 2021,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2021-06",
+      "raw": "Q2'21"
+    },
+    {
+      "id": "Q3-2021",
+      "display": "Q3 2021",
+      "year": 2021,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2021-09",
+      "raw": "Q3'21"
+    },
+    {
+      "id": "Q4-2021",
+      "display": "Q4 2021",
+      "year": 2021,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2021-12",
+      "raw": "Q4'21"
+    },
+    {
+      "id": "Q1-2022",
+      "display": "Q1 2022",
+      "year": 2022,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2022-03",
+      "raw": "Q1'22"
+    },
+    {
+      "id": "Q2-2022",
+      "display": "Q2 2022",
+      "year": 2022,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2022-06",
+      "raw": "Q2'22"
+    },
+    {
+      "id": "Q3-2022",
+      "display": "Q3 2022",
+      "year": 2022,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2022-09",
+      "raw": "Q3'22"
+    },
+    {
+      "id": "Q4-2022",
+      "display": "Q4 2022",
+      "year": 2022,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2022-12",
+      "raw": "Q4'22"
+    },
+    {
+      "id": "Q1-2023",
+      "display": "Q1 2023",
+      "year": 2023,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2023-03",
+      "raw": "Q1'23"
+    },
+    {
+      "id": "Q2-2023",
+      "display": "Q2 2023",
+      "year": 2023,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2023-06",
+      "raw": "Q2'23"
+    },
+    {
+      "id": "Q3-2023",
+      "display": "Q3 2023",
+      "year": 2023,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2023-09",
+      "raw": "Q3'23"
+    },
+    {
+      "id": "Q4-2023",
+      "display": "Q4 2023",
+      "year": 2023,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2023-12",
+      "raw": "Q4'23"
+    },
+    {
+      "id": "Q1-2024",
+      "display": "Q1 2024",
+      "year": 2024,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2024-03",
+      "raw": "Q1'24"
+    },
+    {
+      "id": "Q2-2024",
+      "display": "Q2 2024",
+      "year": 2024,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2024-06",
+      "raw": "Q2'24"
+    },
+    {
+      "id": "Q3-2024",
+      "display": "Q3 2024",
+      "year": 2024,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2024-09",
+      "raw": "Q3'24"
+    },
+    {
+      "id": "Q4-2024",
+      "display": "Q4 2024",
+      "year": 2024,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2024-12",
+      "raw": "Q4'24"
+    },
+    {
+      "id": "Q1-2025",
+      "display": "Q1 2025",
+      "year": 2025,
+      "quarter": 1,
+      "half": null,
+      "month": null,
+      "sortKey": "2025-03",
+      "raw": "Q1'25"
+    },
+    {
+      "id": "Q2-2025",
+      "display": "Q2 2025",
+      "year": 2025,
+      "quarter": 2,
+      "half": null,
+      "month": null,
+      "sortKey": "2025-06",
+      "raw": "Q2'25"
+    },
+    {
+      "id": "Q3-2025",
+      "display": "Q3 2025",
+      "year": 2025,
+      "quarter": 3,
+      "half": null,
+      "month": null,
+      "sortKey": "2025-09",
+      "raw": "Q3'25"
+    },
+    {
+      "id": "Q4-2025",
+      "display": "Q4 2025",
+      "year": 2025,
+      "quarter": 4,
+      "half": null,
+      "month": null,
+      "sortKey": "2025-12",
+      "raw": "Oct'25"
+    }
+  ],
+  "generatedAt": "2025-10-09T21:49:56.409774"
+}
